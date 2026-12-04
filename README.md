@@ -34,13 +34,6 @@ src/           # helper functions for loading data and building the graph
 results/       # tables and charts
 ```
 
-## Running the analysis
-
-```bash
-pip install -r requirements.txt
-jupyter notebook notebooks/analysis.ipynb
-```
-
 ## Methods
 
 - **Graph per municipality:** nodes are stops, edges connect consecutive stops on the same line, and edge weight is the scheduled travel time between those stops, derived from `arrival_time` and `departure_time` in `stop_times.txt`.

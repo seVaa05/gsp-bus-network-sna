@@ -7,7 +7,7 @@ Social network analysis of the bus lines operated by GSP Belgrade in two or thre
 The analysis uses two GTFS feeds of GSP Belgrade (agency `BGPREVOZ`), both downloaded from [data.gov.rs](https://data.gov.rs/sr/datasets/gtfs/):
 
 - **City feed**, version 34 (`feed_version` in `feed_info.txt`), downloaded on 04.12.2026, with about 3,300 stops. Used for Savski venac and Voždovac.
-- **Suburban feed**, version 9, downloaded on [date]. Used for Obrenovac, which is served mainly by suburban lines and has 10 stops in the city feed but 641 in the suburban feed.
+- **Suburban feed**, version 9, downloaded on 4.12.2026. Used for Obrenovac, which is served mainly by suburban lines and has 10 stops in the city feed but 641 in the suburban feed.
 
 The two feeds are different snapshots of the timetable. The analysis compares the municipalities built from them, and this is taken into account in the Limitations.
 

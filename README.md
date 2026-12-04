@@ -61,8 +61,16 @@ GTFS contains the planned timetable, not actual passenger numbers, delays, or st
 
 ## Use of generative AI
 
-[Name the tool, its purpose, and representative prompts, in line with the course rules.]
+Two generative AI tools were used. Each use is listed with its purpose and representative prompts. Prompts are quoted in Serbian, as they were written.
 
+**Google Gemini: finding data sources**
+
+- **Purpose:** finding and comparing sources for municipal boundaries, and navigating the RGZ download portal (geosrbija.rs) to choose the right layer and format.
+- **Representative prompts:**
+  - „Треба ми поуздан извор за граница градских општина Београда у формату који могу да користим за геопросторну анализу“ (a request for a reliable source of municipal boundaries, with a list of questions on official and open sources, formats, CRS, licence and coverage).
+  - „kako mogu da pretrazim“ (how to search the portal).
+
+**Claude (Anthropic): coding, checking and writing**
 ## License
 
 This work was produced for a university course (Napredna analiza podataka).

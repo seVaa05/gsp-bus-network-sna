@@ -4,34 +4,47 @@ Social network analysis of the bus lines operated by GSP Belgrade in two or thre
 
 ## Data
 
-The analysis uses two GTFS feeds of GSP Belgrade (agency `BGPREVOZ`), both downloaded from [data.gov.rs](https://data.gov.rs/sr/datasets/gtfs/):
+The analysis uses two GTFS feeds of GSP Belgrade (agency `BGPREVOZ`), both downloaded from [data.gov.rs](https://data.gov.rs/sr/datasets/gtfs/), and one dataset of municipal boundaries:
 
 - **City feed**, version 34 (`feed_version` in `feed_info.txt`), downloaded on 04.12.2026, with about 3,300 stops. Used for Savski venac and Voždovac.
-- **Suburban feed**, version 9, downloaded on 4.12.2026. Used for Obrenovac, which is served mainly by suburban lines and has 10 stops in the city feed but 641 in the suburban feed.
+- **Suburban feed**, version 9, downloaded on 04.12.2026. Used for Obrenovac, which is served mainly by suburban lines and has 10 stops in the city feed but 641 in the suburban feed.
+- **Municipal boundaries:** RGZ (Republički geodetski zavod), via [geosrbija.rs](https://download.geosrbija.rs/download/download), downloaded on 04.12.2026. The GeoPackage (`opstine_gpkg.gpkg`, EPSG:32634) contains 197 municipalities, including the 17 municipalities of the City of Belgrade. The same data is also available as CSV (`opstine_csv.csv`).
 
 The two feeds are different snapshots of the timetable. The analysis compares the municipalities built from them, and this is taken into account in the Limitations.
 
-The GTFS files are not included in this repository because of their size. Download them manually and unzip each feed into its own folder in `data/`.
+The GTFS files and the boundary files are not included in this repository because of their size. Download them manually and unzip each one into its folder in `data/`: the city feed into `data/Beograd/`, the suburban feed into `data/prigradske/`, and the boundaries into `data/granice/`.
 
 The analysis uses the weekday service (`service_id = RD`, Monday to Friday, defined in `calendar.txt`).
 
-| GTFS file | Used for |
-|---|---|
-| `stops.txt` | Nodes: stop ID, name, and coordinates |
-| `routes.txt` | Bus lines: route ID and short name |
-| `trips.txt` | Links each trip to its line, service, and direction |
-| `calendar.txt` | Selects the weekday service (`RD`) |
-| `stop_times.txt` | Edges between consecutive stops and their travel times |
+| Source | File | Used for |
+|---|---|---|
+| City feed | `stops.txt` | Nodes: stop ID, name, and coordinates |
+| City feed | `routes.txt` | Bus lines: route ID and short name |
+| City feed | `trips.txt` | Links each trip to its line, service, and direction |
+| City feed | `calendar.txt` | Selects the weekday service (`RD`) |
+| City feed | `stop_times.txt` | Edges between consecutive stops and their travel times |
+| Suburban feed | `stops.txt`, `routes.txt`, `trips.txt`, `calendar.txt`, `stop_times.txt` | The same uses, for Obrenovac |
+| Boundaries | `opstine_gpkg.gpkg` | Municipality polygons; assigns each stop to its municipality (point in polygon) |
 
-Municipal boundaries: RGZ (Republički geodetski zavod), via [geosrbija.rs](https://download.geosrbija.rs/download/download), downloaded on 04.12.2026. The GeoPackage (`opstine_gpkg.gpkg`, EPSG:32634) contains 197 municipalities, including the 17 municipalities of the City of Belgrade. The same data is also available as CSV (`opstine_csv.csv`).
+Municipal boundaries: see above.
 
 ## Structure
 
 ```
-data/          # GTFS files (not stored in the repository)
+data/
+  Beograd/       # city GTFS feed (not stored in the repository)
+  prigradske/    # suburban GTFS feed (not stored in the repository)
+  granice/       # municipal boundaries (not stored in the repository)
 notebooks/     # Jupyter notebook with the analysis
 src/           # helper functions for loading data and building the graph
 results/       # tables and charts
+```
+
+## Running the analysis
+
+```bash
+pip install -r requirements.txt
+jupyter notebook notebooks/analysis.ipynb
 ```
 
 ## Methods

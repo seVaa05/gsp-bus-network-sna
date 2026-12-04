@@ -18,7 +18,7 @@ The analysis uses the weekday service (`service_id = RD`, Monday to Friday, defi
 | `calendar.txt` | Selects the weekday service (`RD`) |
 | `stop_times.txt` | Edges between consecutive stops and their travel times |
 
-Municipal boundaries: [source and download date].
+Municipal boundaries: RGZ (Republički geodetski zavod), via [geosrbija.rs](https://download.geosrbija.rs/download/download), downloaded on 04.12.2026. The GeoPackage (`opstine_gpkg.gpkg`, EPSG:32634) contains 197 municipalities, including the 17 municipalities of the City of Belgrade. The same data is also available as CSV (`opstine_csv.csv`).
 
 ## Structure
 

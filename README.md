@@ -4,9 +4,19 @@ Social network analysis of the bus lines operated by GSP Belgrade in two or thre
 
 ## Data
 
-GTFS dataset of GSP Belgrade, version 34, downloaded from [data.gov.rs](https://data.gov.rs/sr/datasets/gtfs/) on [date].
+GTFS dataset of GSP Belgrade, version 34 (`feed_version` in `feed_info.txt`, agency `BGPREVOZ`), downloaded from [data.gov.rs](https://data.gov.rs/sr/datasets/gtfs/) on 04.12.2026. The feed contains about 3,300 stops.
 
 The GTFS files are not included in this repository because of their size. Download them manually and unzip them into the `data/` folder.
+
+The analysis uses the weekday service (`service_id = RD`, Monday to Friday, defined in `calendar.txt`).
+
+| GTFS file | Used for |
+|---|---|
+| `stops.txt` | Nodes: stop ID, name, and coordinates |
+| `routes.txt` | Bus lines: route ID and short name |
+| `trips.txt` | Links each trip to its line, service, and direction |
+| `calendar.txt` | Selects the weekday service (`RD`) |
+| `stop_times.txt` | Edges between consecutive stops and their travel times |
 
 Municipal boundaries: [source and download date].
 
@@ -28,7 +38,7 @@ jupyter notebook notebooks/analysis.ipynb
 
 ## Methods
 
-- **Graph per municipality:** nodes are stops, edges connect consecutive stops on the same line, and edge weight is travel time.
+- **Graph per municipality:** nodes are stops, edges connect consecutive stops on the same line, and edge weight is the scheduled travel time between those stops, derived from `arrival_time` and `departure_time` in `stop_times.txt`.
 - **Structural holes:** `nx.constraint` and `nx.effective_size`.
 - **Edge sensitivity:** edge betweenness centrality and bridges (`nx.bridges`).
 - **Robustness test:** removal of the most important edges and stops, measuring the size of the largest connected component and the average shortest path length.
@@ -36,7 +46,7 @@ jupyter notebook notebooks/analysis.ipynb
 
 ## Limitations
 
-GTFS contains the planned timetable, not actual passenger numbers, delays, or stop capacity. The results apply to one weekday, and the conclusions are structural, not direct measurements of load.
+GTFS contains the planned timetable, not actual passenger numbers, delays, or stop capacity. The results apply to one weekday (service `RD`), and the conclusions are structural, not direct measurements of load.
 
 ## Use of generative AI
 
@@ -44,4 +54,4 @@ GTFS contains the planned timetable, not actual passenger numbers, delays, or st
 
 ## License
 
-[Choose a license, or state that this work was produced for a university course.]
+This work was produced for a university course (Napredna analiza podataka).

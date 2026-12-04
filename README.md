@@ -4,9 +4,14 @@ Social network analysis of the bus lines operated by GSP Belgrade in two or thre
 
 ## Data
 
-GTFS dataset of GSP Belgrade, version 34 (`feed_version` in `feed_info.txt`, agency `BGPREVOZ`), downloaded from [data.gov.rs](https://data.gov.rs/sr/datasets/gtfs/) on 04.12.2026. The feed contains about 3,300 stops.
+The analysis uses two GTFS feeds of GSP Belgrade (agency `BGPREVOZ`), both downloaded from [data.gov.rs](https://data.gov.rs/sr/datasets/gtfs/):
 
-The GTFS files are not included in this repository because of their size. Download them manually and unzip them into the `data/` folder.
+- **City feed**, version 34 (`feed_version` in `feed_info.txt`), downloaded on 04.12.2026, with about 3,300 stops. Used for Savski venac and Voždovac.
+- **Suburban feed**, version 9, downloaded on [date]. Used for Obrenovac, which is served mainly by suburban lines and has 10 stops in the city feed but 641 in the suburban feed.
+
+The two feeds are different snapshots of the timetable. The analysis compares the municipalities built from them, and this is taken into account in the Limitations.
+
+The GTFS files are not included in this repository because of their size. Download them manually and unzip each feed into its own folder in `data/`.
 
 The analysis uses the weekday service (`service_id = RD`, Monday to Friday, defined in `calendar.txt`).
 
@@ -46,7 +51,7 @@ jupyter notebook notebooks/analysis.ipynb
 
 ## Limitations
 
-GTFS contains the planned timetable, not actual passenger numbers, delays, or stop capacity. The results apply to one weekday (service `RD`), and the conclusions are structural, not direct measurements of load.
+GTFS contains the planned timetable, not actual passenger numbers, delays, or stop capacity. The results apply to one weekday (service `RD`), and the conclusions are structural, not direct measurements of load. The city feed (version 34, valid from 27.10.2026) and the suburban feed (version 9, valid from 13.05.2026) are different timetable snapshots, so the Obrenovac graph reflects a different timetable period than the Savski venac and Voždovac graphs. The comparison is therefore structural, and the results are not directly comparable in terms of timing.
 
 ## Use of generative AI
 

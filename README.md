@@ -40,12 +40,7 @@ src/           # helper functions for loading data and building the graph
 results/       # tables and charts
 ```
 
-## Running the analysis
 
-```bash
-pip install -r requirements.txt
-jupyter notebook notebooks/analysis.ipynb
-```
 
 ## Methods
 

@@ -1,0 +1,244 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_url,route_color,route_text_color,route_sort_order,continuous_pickup,continuous_drop_off,zone
+12,BGPREVOZ,12,Omladinski stadion - Banovo brdo,0,,ED3237,FFFFFF,0,,,beograd
+14,BGPREVOZ,14,Ustanička - Banjica,0,,ED3237,FFFFFF,0,,,beograd
+71,BGPREVOZ,71,Zeleni Venac - Bežanija /Ledine/,3,,0098DA,FFFFFF,0,,,beograd
+50026,BGPREVOZ,26N,Dorćol/Dunavska/ - Braće Jerković,3,,2b2d87,ffffff,0,,,beograd
+90002,BGPREVOZ,E2,Petlovo brdo - Trg republike,3,,00A859,FFFFFF,0,,,beograd
+90003,BGPREVOZ,E6,Mirijevo 4 - Novi Beograd /Blok 45/,3,,00A859,FFFFFF,0,,,beograd
+46,BGPREVOZ,46,Beograd na vodi - Mirijevo,3,,0098DA,FFFFFF,0,,,beograd
+77,BGPREVOZ,77,Zvezdara - Bežanijska Kosa /Bolnica/,3,,0098DA,FFFFFF,0,,,beograd
+95,BGPREVOZ,95,Novi Beograd /Blok 45/ - Borča 3,3,,0098DA,FFFFFF,0,,,beograd
+8,BGPREVOZ,8,Omladinski stadion - Banjica,0,,ed3237,ffffff,0,,,beograd
+10,BGPREVOZ,10,Kalemegdan /Donji grad/ - Banjica,0,,ED3237,FFFFFF,0,,,beograd
+55,BGPREVOZ,55,Zvezdara - Stari Železnik,3,,0098DA,FFFFFF,0,,,beograd
+551,BGPREVOZ,551,Beograd na vodi - Sremčica,3,,0098DA,FFFFFF,0,,,beograd
+91,BGPREVOZ,91,Beograd na vodi - Ostružnica /Novo Naselje/,3,,0098DA,FFFFFF,0,,,beograd
+1091,BGPREVOZ,91a,Ostružnica /česma/ - Ostružnica /Novo naselje/ - Beograd na vodi,3,,0098da,ffffff,0,,,beograd
+50056,BGPREVOZ,56N,Trg Republike - Petlovo brdo -  Rušanj,3,,2b2d87,ffffff,0,,,beograd
+50401,BGPREVOZ,401N,Dorćol/Dunavska/ - Pinosava,3,,2b2d87,ffffff,0,,,beograd
+21,BGPREVOZ,21,Trg Slavija - Učiteljsko naselje,11,,F58634,FFFFFF,0,,,beograd
+40,BGPREVOZ,40,Zvezdara - Banjica 2,11,,F58634,FFFFFF,0,,,beograd
+19,BGPREVOZ,19,Trg Slavija - Konjarnik,11,,F58634,FFFFFF,0,,,beograd
+22,BGPREVOZ,22,Trg Slavija - Kruševačka,11,,F58634,FFFFFF,0,,,beograd
+40101,BGPREVOZ,EKO1,Vukov spomenik - Naselje Belvil,3,,0098DA,FFFFFF,0,,,beograd
+10038,BGPREVOZ,38L,Pogon Kosmaj - Železnička stanica /Beograd Centar/,3,,0098DA,FFFFFF,0,,,beograd
+407,BGPREVOZ,407,Voždovac - Bela Reka,3,,0098DA,FFFFFF,0,,,beograd
+64,BGPREVOZ,64,Zvezdara (Zeleno brdo) - Šumice,3,,0098da,ffffff,0,,,beograd
+20407,BGPREVOZ,407L,Bela reka - Stara Lipovica - Trebež /okretnica/,3,,0098DA,FFFFFF,0,,,beograd
+20026,BGPREVOZ,26L,Medaković 3 - Vojvode Vlahovića /Terminus/,3,,0098DA,FFFFFF,0,,,beograd
+48,BGPREVOZ,48,Železnička stanica Pančevački most - Miljakovac 3,3,,0098DA,FFFFFF,0,,,beograd
+310,BGPREVOZ,310,Šumice - Mali mokri lug,3,,0098DA,FFFFFF,0,,,beograd
+506,BGPREVOZ,506,Miljakovac 1 - Resnik /Edvarda Griga/ - Resnik /Patin Majdan/,3,,0098DA,FFFFFF,0,,,beograd
+47,BGPREVOZ,47,Slavija /Birčanova/ - Resnik /Železnička stanica/,3,,0098DA,FFFFFF,0,,,beograd
+30,BGPREVOZ,30,Birčaninova - Medaković 2,3,,0098DA,FFFFFF,0,,,beograd
+308,BGPREVOZ,308,Šumice - Veliki Mokri lug,3,,0098DA,FFFFFF,0,,,beograd
+92,BGPREVOZ,92,Beograd na vodi - Ostružnica /Karaula/,3,,0098DA,FFFFFF,0,,,beograd
+534,BGPREVOZ,534,Cerak Vinogradi - Ripanj /groblje/,3,,0098DA,FFFFFF,0,,,beograd
+553,BGPREVOZ,553,Beograd na vodi - Rucka,3,,0098DA,FFFFFF,0,,,beograd
+511,BGPREVOZ,511,Beograd na vodi - Sremčica,3,,0098DA,FFFFFF,0,,,beograd
+13,BGPREVOZ,13,Banovo brdo - Blok 45,0,,ed3237,ffffff,0,,,beograd
+50051,BGPREVOZ,51N,Trg Republike - Bele Vode,3,,2b2d87,ffffff,0,,,beograd
+58,BGPREVOZ,58,Pančevački most /Železnička stanica/ - Novi Železnik,3,,0098DA,FFFFFF,0,,,beograd
+50029,BGPREVOZ,29N,Studentski Trg - Medaković 3,3,,2b2d87,ffffff,0,,,beograd
+31,BGPREVOZ,31,Studentski trg - Konjarnik,3,,0098DA,FFFFFF,0,,,beograd
+84,BGPREVOZ,84,Nova Galenika -Zeleni venac - Nova Galenika,3,,0098da,ffffff,0,,,beograd
+67,BGPREVOZ,67,Novi Beograd (Blok 70A) - Zeleni venac - Novi Beograd (Blok 70A),3,,0098da,ffffff,0,,,beograd
+33,BGPREVOZ,33,Pančevački most /Železnička stanica/ - Kumodraž,3,,0098DA,FFFFFF,0,,,beograd
+20406,BGPREVOZ,406L,Voždovac - Zemljoradnička - Beli potok /Igralište/,3,,0098DA,FFFFFF,0,,,beograd
+409,BGPREVOZ,409,Voždovac - Jajinci - Ulica Ruža - Voždovac,3,,0098DA,FFFFFF,0,,,beograd
+90004,BGPREVOZ,E9,Kumodraž - Studentski Trg,3,,00A859,FFFFFF,0,,,beograd
+50033,BGPREVOZ,33N,Studentski Trg - Kumodraž,3,,2b2d87,ffffff,0,,,beograd
+10025,BGPREVOZ,25P,Mirijevo 4 - Kumodraž /Stepina kuća/,3,,0098DA,FFFFFF,0,,,beograd
+56,BGPREVOZ,56,Zeleni Venac - Petlovo brdo,3,,0098DA,FFFFFF,0,,,beograd
+401,BGPREVOZ,401,Slavija /Birčaninova/ - Pinosava,3,,0098DA,FFFFFF,0,,,beograd
+1401,BGPREVOZ,401a,Trg Slavija /Birčaninova/ - Beli potok - Pinosava,3,,0098da,ffffff,0,,,beograd
+402,BGPREVOZ,402,Slavija /Birčaninova/ - Beli potok,3,,0098DA,FFFFFF,0,,,beograd
+404,BGPREVOZ,404,Bela reka - Trešnja /Okretnica/,3,,0098DA,FFFFFF,0,,,beograd
+408,BGPREVOZ,408,Voždovac - Ralja /Drumine/,3,,0098DA,FFFFFF,0,,,beograd
+20,BGPREVOZ,20,Mirijevo 3 - Veliki Mokri lug,3,,0098DA,FFFFFF,0,,,beograd
+25,BGPREVOZ,25,Karaburma 2 - Kumodraž 2,3,,0098DA,FFFFFF,0,,,beograd
+78,BGPREVOZ,78,Banjica 2 - Zemun /Novi Grad/,3,,0098DA,FFFFFF,0,,,beograd
+15,BGPREVOZ,15,Zemun /Novi grad/ - Zeleni venac - Zemun /Novi grad/,3,,0098da,ffffff,0,,,beograd
+51,BGPREVOZ,51,Beograd na vodi - Bele Vode,3,,0098DA,FFFFFF,0,,,beograd
+50,BGPREVOZ,50,Ustanička - Banovo brdo,3,,0098DA,FFFFFF,0,,,beograd
+600,BGPREVOZ,600,Železnička stanica Beograd (centar) - Aerodrom Nikola Tesla,3,,0098da,ffffff,0,,,beograd
+601,BGPREVOZ,601,Beograd na vodi - Surčin,3,,0098da,ffffff,0,,,beograd
+607,BGPREVOZ,607,Banovo Brdo - Aerodrom Nikola Tesla,3,,0098da,ffffff,0,,,beograd
+90005,BGPREVOZ,A1,Trg Slavija - Aerodrom Nikola Tesla,3,,00A859,FFFFFF,0,,,beograd
+34,BGPREVOZ,34,Topčidersko brdo (Senjak) - Pere Velimirovića,3,,0098DA,FFFFFF,0,,,beograd
+49,BGPREVOZ,49,Banovo brdo - Naselje /Stepa Stepanović/,3,,0098DA,FFFFFF,0,,,beograd
+50037,BGPREVOZ,37N,Trg Republike - Kneževac,3,,2b2d87,ffffff,0,,,beograd
+50015,BGPREVOZ,15N,Trg Republike - Zemun /Novi Grad/ - Železnička stanica  Zemun polje ,3,,2b2d87,ffffff,0,,,beograd
+50511,BGPREVOZ,511N,Studentski trg - Sremčica,3,,2b2d87,ffffff,0,,,beograd
+51511,BGPREVOZ,511Na,Studentski trg - Sremčica,3,,2b2d87,ffffff,0,,,beograd
+52511,BGPREVOZ,511Nb,Studentski trg - Novi Železnik,3,,2b2d87,ffffff,0,,,beograd
+50860,BGPREVOZ,860N,Trg Slavija - Obrenovac,3,,2b2d87,ffffff,0,,,beograd
+50581,BGPREVOZ,581N,Trg Slavija - Lazarevac,3,,2b2d87,ffffff,0,,,beograd
+50706,BGPREVOZ,706N,Studentski trg - Nova Galenika - Batajnica,3,,2b2d87,ffffff,0,,,beograd
+50707,BGPREVOZ,707N,Studentski trg - Altina - Zemun polje,3,,2b2d87,ffffff,0,,,beograd
+50302,BGPREVOZ,302N,Studentski trg - Vrčin - Zaklopača - Grocka - Begaljica,3,,2b2d87,ffffff,0,,,beograd
+29,BGPREVOZ,29,Studentski Trg - Medaković 3,11,,F58634,FFFFFF,0,,,beograd
+42,BGPREVOZ,42,Petlovo brdo - Trg Slavija - Petlovo brdo,3,,0098da,ffffff,0,,,beograd
+704,BGPREVOZ,704,Zemun polje - Zeleni venac - Zemun polje,3,,0098da,ffffff,0,,,beograd
+707,BGPREVOZ,707,Zemun polje - Zeleni venac - Zemun polje,3,,0098da,ffffff,0,,,beograd
+17,BGPREVOZ,17,Konjarnik - Zemun /Gornji grad/,3,,0098DA,FFFFFF,0,,,beograd
+68,BGPREVOZ,68,Novi Beograd (Blok 70) - Zeleni venac - Novi Beograd (Blok 70),3,,0098da,ffffff,0,,,beograd
+72,BGPREVOZ,72,Zeleni Venac - Aerodrom Nikola Tesla,3,,0098DA,FFFFFF,0,,,beograd
+706,BGPREVOZ,706,Zeleni Venac - Batajnica,3,,0098DA,FFFFFF,0,,,beograd
+52,BGPREVOZ,52,Zeleni Venac - Cerak Vinogradi,3,,0098DA,FFFFFF,0,,,beograd
+53,BGPREVOZ,53,Zeleni Venac - Vidikovac,3,,0098DA,FFFFFF,0,,,beograd
+88,BGPREVOZ,88,Zemun /Kej Oslobođenja/ - Novi Železnik,3,,0098DA,FFFFFF,0,,,beograd
+403,BGPREVOZ,403,Voždovac - Zuce,3,,0098DA,FFFFFF,0,,,beograd
+405,BGPREVOZ,405,Voždovac - Glumčevo Brdo,3,,0098DA,FFFFFF,0,,,beograd
+11009,BGPREVOZ,9A,Blok 72 /TC Euroazija/ – Trg Slavija – Blok 72 /TC Euroazija/,3,,0098da,ffffff,0,,,beograd
+503,BGPREVOZ,503,Voždovac - Resnik /Železnička Stanica/,3,,0098DA,FFFFFF,0,,,beograd
+50047,BGPREVOZ,47N,Trg Republike - Resnik /Železnička Stanica/,3,,2b2d87,ffffff,0,,,beograd
+52047,BGPREVOZ,47Na,Trg Slavija - Resnik /Železnička Stanica/,3,,2b2d87,ffffff,0,,,beograd
+23,BGPREVOZ,23,Karaburma 2 - Vidikovac,3,,0098DA,FFFFFF,0,,,beograd
+50031,BGPREVOZ,31N,Studentski Trg - Konjarnik,3,,2b2d87,ffffff,0,,,beograd
+11002,BGPREVOZ,2L,Pristanište - Trg Slavija - Gospodarska mehana,0,,ed3237,ffffff,0,,,beograd
+59,BGPREVOZ,59,Slavija /Birčanova/ - Petlovo brdo,3,,0098DA,FFFFFF,0,,,beograd
+80,BGPREVOZ,80,Čukarička padina - Ikea,3,,0098da,ffffff,0,,,beograd
+60,BGPREVOZ,60,Zeleni venac - Muzej savremene umetnosti - Novi Beograd /Toplana/,3,,0098da,ffffff,0,,,beograd
+20060,BGPREVOZ,60L,Zeleni venac - Novi Beograd /Toplana/,3,,0098da,ffffff,0,,,beograd
+406,BGPREVOZ,406,Voždovac - Institut,3,,0098DA,FFFFFF,0,,,beograd
+70,BGPREVOZ,70,Bežanijska kosa - Ikea,3,,0098DA,FFFFFF,0,,,beograd
+50603,BGPREVOZ,603N,Studentski trg - Dobanovci - Ugrinovci,3,,2b2d87,ffffff,0,,,beograd
+51603,BGPREVOZ,603Na,Studentski trg - Dobanovci - Ugrinovci,3,,2b2d87,ffffff,0,,,beograd
+65,BGPREVOZ,65,Zvezdara 2 - Novo Bežanijsko Groblje,3,,0098DA,FFFFFF,0,,,beograd
+38,BGPREVOZ,38,Šumice - Pogon Kosmaj - Veliki Mokri lug,3,,0098DA,FFFFFF,0,,,beograd
+83,BGPREVOZ,83,Crveni Krst - Zemun /Bačka/,3,,0098DA,FFFFFF,0,,,beograd
+85,BGPREVOZ,85,Banovo brdo - Borča 3,3,,0098DA,FFFFFF,0,,,beograd
+21001,BGPREVOZ,7L,Ustanička - Pogon  Sava  ,0,,ed3237,ffffff,0,,,beograd
+4009,BGPREVOZ,9L,Banjica - Pogon  Sava ,0,,ed3237,ffffff,0,,,beograd
+50041,BGPREVOZ,41A,Studentski trg - Banjica 2,3,,0098da,ffffff,0,,,beograd
+37,BGPREVOZ,37,Pančevački most /Železnička stanica/ - Kneževac,3,,0098DA,FFFFFF,0,,,beograd
+44,BGPREVOZ,44,Topčidersko brdo /Senjak/ - Viline vode - Dunav stanica,3,,0098DA,FFFFFF,0,,,beograd
+1044,BGPREVOZ,44a,Topčideresko brdo /Senjak/ - Luka Beograd - Viline vode - ŽS Dunav Stanica,3,,0098da,ffffff,0,,,beograd
+51026,BGPREVOZ,26Na,Naselje Braće Jerković - Medaković 3 - Trg Slavija,3,,2b2d87,ffffff,0,,,beograd
+10027,BGPREVOZ,27E,Novi Beograd /Blok 20/ - Mirijevo 4,3,,0098DA,FFFFFF,0,,,beograd
+94,BGPREVOZ,94,Novi Beograd /Blok 45/ - Resnik /Edvarda Griga/,3,,0098DA,FFFFFF,0,,,beograd
+50072,BGPREVOZ,72N,Trg republike - Aerodrom  Nikola Tesla ,3,,2b2d87,ffffff,0,,,beograd
+75,BGPREVOZ,75,Zeleni Venac - Bežanijska Kosa,3,,0098DA,FFFFFF,0,,,beograd
+74,BGPREVOZ,74,Bežanijska kosa - Mirijevo 3,3,,0098DA,FFFFFF,0,,,beograd
+16,BGPREVOZ,16,Karaburma 2 - Novi Beograd /Paviljoni/,3,,0098DA,FFFFFF,0,,,beograd
+50601,BGPREVOZ,601N,Trg Slavija - Surčin,3,,2b2d87,ffffff,0,,,beograd
+26,BGPREVOZ,26,Dorćol /Dunavska/ - Braće Jerković,3,,0098DA,FFFFFF,0,,,beograd
+40102,BGPREVOZ,EKO2,Dorćol /SRC Milan Gale Muškatirović/ - Beograd na vodi,3,,0098DA,ffffff,0,,,beograd
+18,BGPREVOZ,18,Medaković 3 - Zemun /Bačka/,3,,0098DA,FFFFFF,0,,,beograd
+36,BGPREVOZ,36,Železnička stanica Beograd Centar - Trg Slavija - Železnička stanica Beograd Centar,3,,0098DA,FFFFFF,0,,,beograd
+39,BGPREVOZ,39,Slavija /Birčanova/ - Kumodraž 1,3,,0098DA,FFFFFF,0,,,beograd
+50493,BGPREVOZ,493N,BAS - Trg Slavija - Mladenovac - Sopot,3,,2b2d87,ffffff,0,,,beograd
+201,BGPREVOZ,KC1,Beograd (jug) - Klinički centar Srbije - Beograd (jug),3,,0098da,ffffff,0,,,beograd
+312,BGPREVOZ,312,MZ Veliki mokri lug - Kumodraž - Medaković 3 - Kumodraž - MZ Veliki mokri lug,3,,0098da,ffffff,0,,,beograd
+10003,BGPREVOZ,3A,Beograd na vodi - Kneževac,3,,0098DA,FFFFFF,0,,,beograd
+50018,BGPREVOZ,18N,Medaković 3 - Zemun (Bačka),3,,2b2d87,ffffff,0,,,beograd
+50095,BGPREVOZ,95N,Novi Beograd (Blok 45) - Trg republike - Borča 3,3,,2b2d87,ffffff,0,,,beograd
+35,BGPREVOZ,35,Novi Beograd /Blok 58/ - Lešće /Groblje/,3,,0098da,ffffff,0,,,beograd
+30002,BGPREVOZ,2A,Dorćol SRC Milan Gale Muškatirović - Beograd na vodi - Dorćol SRC Milan Gale Muškatirović,3,,0098da,ffffff,0,,,beograd
+60352,BGPREVOZ,352A,Šumice - Vrčin - Umčari - Dražanj,3,,0098DA,FFFFFF,0,,,predgradje
+60225,BGPREVOZ,353,Dražanj - Živkovac - Šumice (autoputem),3,,0098DA,FFFFFF,0,,,predgradje
+60226,BGPREVOZ,354,Šumice - Vrčin - Zaklopača - Grocka - Kamendol,3,,0098DA,FFFFFF,0,,,predgradje
+60227,BGPREVOZ,354A,Šumice - Vrčin - Zaklopača - Grocka - Živkovac,3,,0098DA,FFFFFF,0,,,predgradje
+60230,BGPREVOZ,355,Šumice - Grocka - Kamendol - Dražanj,3,,0098DA,FFFFFF,0,,,predgradje
+60229,BGPREVOZ,355A,Šumice - Grocka - Kamendol - Živkovac - Dražanj,3,,0098DA,FFFFFF,0,,,predgradje
+60355,BGPREVOZ,355B,Šumice - Grocka - Brestovik - Kamendol - Dražanj,3,,0098DA,FFFFFF,0,,,predgradje
+60231,BGPREVOZ,356,Šumice - Grocka - Brestovik - Kamendol - Pudarci,3,,0098DA,FFFFFF,0,,,predgradje
+60232,BGPREVOZ,361,Šumice - Grocka - Živkovac,3,,0098DA,FFFFFF,0,,,predgradje
+60235,BGPREVOZ,362,Živkovac - Šumice (autoputem),3,,0098DA,FFFFFF,0,,,predgradje
+60245,BGPREVOZ,462,Šumice - Vrčin - Jaričište,3,,0098DA,FFFFFF,0,,,predgradje
+60331,BGPREVOZ,860P,Banovo brdo - Poljane (Donji kraj),3,,0098DA,FFFFFF,0,,,predgradje
+60318,BGPREVOZ,5533V,Barajevo - Srednji kraj - Karaula - Stara Lipovica - Trebež -  Barajevo,3,,0098DA,FFFFFF,0,,,predgradje
+60333,BGPREVOZ,860T,Industrijska zona Barič - Vukićevica,3,,0098DA,FFFFFF,0,,,predgradje
+60335,BGPREVOZ,860U,Industrijska zona Barič - Ušće,3,,0098DA,FFFFFF,0,,,predgradje
+61335,BGPREVOZ,860U1,AS Obrenovac - Staro Ušće,3,,0098DA,FFFFFF,0,,,predgradje
+60467,BGPREVOZ,467,Vrčin - Grocka - Brestovik - Kamendol - Ilinski kraj,3,,0098DA,FFFFFF,0,,,predgradje
+60332,BGPREVOZ,860J,BAS - Jasenak (puž),3,,0098DA,FFFFFF,0,,,predgradje
+60258,BGPREVOZ,491A,Beograd - Ralja - Sopot - Mladenovac,3,,0098DA,FFFFFF,0,,,predgradje
+60327,BGPREVOZ,860A,BAS - Rucka - Mala Moštanica - Barič (ambulanta),3,,0098DA,ffffff,0,,,predgradje
+60345,BGPREVOZ,860C,BAS - Baričkih boraca - Industrijska zona Barič,3,,0098DA,FFFFFF,0,,,predgradje
+60314,BGPREVOZ,451A,Voždovac - Stojnik,3,,00a3d7,ffffff,0,,,predgradje
+60255,BGPREVOZ,470A,Voždovac - Parcani - Mala Ivanča (Avalskim putem),3,,00a3d7,ffffff,0,,,predgradje
+60285,BGPREVOZ,860E,Beograd na vodi - Obrenovac (ekspres),3,,0098DA,FFFFFF,0,,,predgradje
+60329,BGPREVOZ,860D,Banovo brdo - Veverički kraj - Draževac,3,,0098DA,FFFFFF,0,,,predgradje
+60290,BGPREVOZ,5570,Barajevo - Obrenovac,3,,0098DA,FFFFFF,0,,,predgradje
+60237,BGPREVOZ,363,Šumice - Grocka - Brestovik - Kamendol - Živkovac,3,,0098DA,FFFFFF,0,,,predgradje
+60223,BGPREVOZ,351,Šumice - Grocka - Brestovik - Dražanj,3,,0098DA,FFFFFF,0,,,predgradje
+60240,BGPREVOZ,450,Voždovac - Sopot (Avalskim putem),3,,00a3d7,ffffff,0,,,predgradje
+60241,BGPREVOZ,451,Voždovac - Babe - Stojnik,3,,00a3d7,ffffff,0,,,predgradje
+60252,BGPREVOZ,466,Voždovac - Jaričište - Vrčin (centar),3,,0098DA,FFFFFF,0,,,predgradje
+60254,BGPREVOZ,470,Voždovac - Mala Ivanča (Avalskim putem),3,,00a3d7,ffffff,0,,,predgradje
+60256,BGPREVOZ,474,Voždovac - Parcani,3,,00a3d7,ffffff,0,,,predgradje
+60257,BGPREVOZ,491,Voždovac - Ralja - Mladenovac,3,,00a3d7,ffffff,0,,,predgradje
+60323,BGPREVOZ,860M,Beograd na vodi - Industrijska zona Barič - Obrenovac,3,,0098DA,FFFFFF,0,,,predgradje
+60341,BGPREVOZ,860MV,BAS - Naselje Sava (preko autoputa Miloš Veliki),3,,0098DA,FFFFFF,0,,,predgradje
+62335,BGPREVOZ,860U2,Industrijska zona Barič - Ušće (Gola bara),3,,0098DA,FFFFFF,0,,,predgradje
+60336,BGPREVOZ,860I,BAS - Surčin - Industrijska zona Barič,3,,0098DA,FFFFFF,0,,,predgradje
+60121,BGPREVOZ,5533A,Srednji kraj - Glumčevo brdo - Lipovica - Trebež - Barajevo,3,,0098DA,FFFFFF,0,,,predgradje
+60340,BGPREVOZ,860G,Industrijska zona Barič - Grabovac (Donji kraj) - Dren (Iverić),3,,00a3d7,ffffff,0,,,predgradje
+60034,BGPREVOZ,901,Belo polje - Zabrežje,3,,0098DA,FFFFFF,0,,,predgradje
+60038,BGPREVOZ,911,Bora Kečić - Mladost,3,,0098DA,FFFFFF,0,,,predgradje
+60039,BGPREVOZ,911A,Bora Kečić - TENT A - Mladost,3,,0098DA,FFFFFF,0,,,predgradje
+60045,BGPREVOZ,912,GAJ - Naselje Sava - Rojkovac - Zvečka (Čede Todorovića),3,,0098DA,FFFFFF,0,,,predgradje
+60043,BGPREVOZ,912B,GAJ - Naselje Sava - Rojkovac - Zvečka (Čede Todorovića),3,,0098DA,FFFFFF,0,,,predgradje
+60047,BGPREVOZ,921,Obrenovac - Zvečka (Čede Todorovića),3,,0098DA,FFFFFF,0,,,predgradje
+60052,BGPREVOZ,932,Obrenovac - Jasenak (Šumadija) - Obrenovac,3,,0098DA,FFFFFF,0,,,predgradje
+60064,BGPREVOZ,946,Lazarevac - Poljane - Stubline - Obrenovac,3,,0098DA,FFFFFF,0,,,predgradje
+60065,BGPREVOZ,951,Obrenovac - Veliko polje (Gornji kraj),3,,0098DA,FFFFFF,0,,,predgradje
+60066,BGPREVOZ,951A,Obrenovac - Veliko polje (Stamenića kraj),3,,0098DA,FFFFFF,0,,,predgradje
+60067,BGPREVOZ,952A,Obrenovac - Veliko polje - Obrenovac,3,,0098DA,FFFFFF,0,,,predgradje
+60068,BGPREVOZ,953A,Obrenovac - Stubline - Obrenovac,3,,0098DA,FFFFFF,0,,,predgradje
+60077,BGPREVOZ,960,Obrenovac - Piroman,3,,0098DA,FFFFFF,0,,,predgradje
+60293,BGPREVOZ,961,Obrenovac - Stubline - Piroman,3,,0098DA,FFFFFF,0,,,predgradje
+60294,BGPREVOZ,961A,Obrenovac -  Stubline  - Piroman,3,,0098DA,FFFFFF,0,,,predgradje
+60085,BGPREVOZ,975,Obrenovac - Orašac - Vukićevica (Arsenovića kraj) - Vukićevica,3,,0098DA,FFFFFF,0,,,predgradje
+60295,BGPREVOZ,975A,Obrenovac - Orašac - Vukićevica (Arsenovića kraj) - Vukićevica,3,,0098DA,FFFFFF,0,,,predgradje
+60296,BGPREVOZ,975B,Obrenovac - LJubinić - Vukićevica (Arsenovića kraj) - Vukićevica,3,,0098DA,FFFFFF,0,,,predgradje
+60087,BGPREVOZ,977,Obrenovac - LJubinić - Vukićevica,3,,0098DA,FFFFFF,0,,,predgradje
+61977,BGPREVOZ,977A,Vukićevica - Ljubinić - Grabovac - Obrenovac,3,,0098DA,FFFFFF,0,,,predgradje
+60280,BGPREVOZ,592,Banovo brdo - Rašića kraj - Draževac,3,,0098DA,FFFFFF,0,,,predgradje
+60292,BGPREVOZ,923B,Obrenovac - Skela,3,,0098DA,FFFFFF,0,,,predgradje
+60224,BGPREVOZ,352,Šumice - Dražanj (autoputem),3,,0098DA,FFFFFF,0,,,predgradje
+60228,BGPREVOZ,354B,Šumice - Vrčin - Zaklopača - Grocka,3,,0098DA,FFFFFF,0,,,predgradje
+60238,BGPREVOZ,366,Šumice - Umčari - Kamendol (autoputem),3,,0098DA,FFFFFF,0,,,predgradje
+60239,BGPREVOZ,366A,Kamendol - Šumice (autoputem),3,,0098DA,FFFFFF,0,,,predgradje
+60244,BGPREVOZ,461,Šumice - Vrčin - Ravnice,3,,0098DA,FFFFFF,0,,,predgradje
+60270,BGPREVOZ,581,BAS - Lazarevac,3,,0098DA,FFFFFF,0,,,predgradje
+60272,BGPREVOZ,581E,BAS - Lazarevac (ekspres),3,,0098DA,FFFFFF,0,,,predgradje
+60048,BGPREVOZ,922,Obrenovac - Ratari,3,,0098DA,FFFFFF,0,,,predgradje
+60049,BGPREVOZ,923,Obrenovac - Skela,3,,0098DA,FFFFFF,0,,,predgradje
+60069,BGPREVOZ,953,Obrenovac - Poljane,3,,0098DA,FFFFFF,0,,,predgradje
+60073,BGPREVOZ,958,Obrenovac - Trstenica (oba kraja) - Obrenovac,3,,0098DA,FFFFFF,0,,,predgradje
+60074,BGPREVOZ,959,Obrenovac - Brović,3,,0098DA,FFFFFF,0,,,predgradje
+60088,BGPREVOZ,978,Obrenovac - Vukićevica - LJubinić,3,,0098DA,FFFFFF,0,,,predgradje
+60091,BGPREVOZ,983,Obrenovac - Brović,3,,0098DA,ffffff,0,,,predgradje
+60284,BGPREVOZ,860,Beograd na vodi - Obrenovac,3,,00a3d7,ffffff,0,,,predgradje
+60271,BGPREVOZ,581A,BAS - Lazarevac (Dom zdravlja),3,,0098DA,FFFFFF,0,,,predgradje
+60040,BGPREVOZ,912A,TENT A - Valjevskim putem - Zvečka (Čede Todorovića) - Šabačkim putem - TENT A,3,,0098DA,FFFFFF,0,,,predgradje
+62337,BGPREVOZ,492,Šumice - Mladenovac AS,3,,00a3d7,ffffff,0,,,predgradje
+60342,BGPREVOZ,860R,Industrijska zona Barič - Rvati - Trstenica - Industrijska zona Barič,3,,0098DA,FFFFFF,0,,,predgradje
+60122,BGPREVOZ,5533B,Barajevo - Trebež - Ctara Lipovica - Glumčevo brdo - Nenadovac - Barajevo,3,,0098DA,FFFFFF,0,,,predgradje
+60328,BGPREVOZ,860BL,Industrijska zona Barič - Lazarevac,3,,0098DA,FFFFFF,0,,,predgradje
+60324,BGPREVOZ,860L, Obrenovac - Lazarevac,3,,0098DA,FFFFFF,0,,,predgradje
+60326,BGPREVOZ,860S,BAS - Mislođin - Stepojevac,3,,0098da,ffffff,0,,,predgradje
+60062,BGPREVOZ,940,Obrenovac - Stepojevac,3,,0098DA,FFFFFF,0,,,predgradje
+60054,BGPREVOZ,934,Obrenovac - Baljevac (Ibarska Magistrala),3,,0098DA,FFFFFF,0,,,predgradje
+60060,BGPREVOZ,939,Obrenovac - Jasenak - Baljevac (Ibarska Magistrala),3,,0098DA,FFFFFF,0,,,predgradje
+60061,BGPREVOZ,939A,Obrenovac - Jasenak - Baljevac (Ibarska Magistrala),3,,0098DA,FFFFFF,0,,,predgradje
+60330,BGPREVOZ,860V,Banovo brdo - Baljevac (Ibarska magistrala),3,,0098DA,FFFFFF,0,,,predgradje
+60325,BGPREVOZ,860B,Beograd na vodi - Mala Moštanica - Industrijska zona Barič,3,,00a3d7,ffffff,0,,,predgradje
+60339,BGPREVOZ,860VP,Duboko - Veliko polje,3,,0098DA,FFFFFF,0,,,predgradje
+60396,BGPREVOZ,860Z,Duboko - Mala Moštanica - Zabrežje,3,,0098DA,FFFFFF,0,,,predgradje
+60242,BGPREVOZ,460,BАS - Mala Ivanča (autoputem),3,,0098DA,FFFFFF,0,,,predgradje
+60243,BGPREVOZ,460A,BAS - Mali Popović - Mala Ivanča (autoputem),3,,0098DA,FFFFFF,0,,,predgradje
+60248,BGPREVOZ,464,Sopot - Mali Popović - Mali Požarevac - BAS,3,,0098DA,FFFFFF,0,,,predgradje
+60249,BGPREVOZ,465,Sopot (Stanojevac) - BAS ,3,,0098DA,FFFFFF,0,,,predgradje
+60465,BGPREVOZ,465A,BAS - SP Lasta - Mali Požarevac - Sopot,3,,0098DA,FFFFFF,0,,,predgradje
+60317,BGPREVOZ,466A,BAS - Vrčin (centar),3,,0098DA,FFFFFF,0,,,predgradje
+60260,BGPREVOZ,493,BAS - Mali Požarevac - Mladenovac (autoputem),3,,0098DA,FFFFFF,0,,,predgradje
+60261,BGPREVOZ,493A,BAS - Mali Požarevac - Mladenovac (autoputem),3,,0098DA,FFFFFF,0,,,predgradje
+60493,BGPREVOZ,493B,BAS - SP Lasta - Mali Požarevac - Mladenovac (autoputem),3,,0098DA,FFFFFF,0,,,predgradje
+62336,BGPREVOZ,493K,Mladenovac AS - Beograd ( Mostarska Petlja) - Mladenovac AS,3,,0098DA,FFFFFF,0,,,predgradje
+60263,BGPREVOZ,494A,Mladenovac - Senaja - Mali Požarevac - BAS,3,,0098DA,FFFFFF,0,,,predgradje
+60264,BGPREVOZ,499,Mladenovac - Dubona - Šepšin - Senaja - BAS,3,,0098DA,FFFFFF,0,,,predgradje
+60289,BGPREVOZ,4414A,Sopot - Mala Ivanča - Mali Požarevac - BAS,3,,0098DA,FFFFFF,0,,,predgradje

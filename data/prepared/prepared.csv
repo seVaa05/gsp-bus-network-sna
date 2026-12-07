@@ -1,639 +1,639 @@
 stop_id,stop_code,stop_name,stop_lat,stop_lon,zone_id,location_type,opstina_ime
-20010,10,Ekonomski fakultet,44.810835,20.454103,1,0,Savsi venac
-20012,12,Savski trg,44.806882,20.45513,1,0,Savsi venac
-20013,13,Savski trg,44.807265449,20.4555010368,1,0,Savsi venac
-20014,14,Palata pravde,44.804311,20.452994,1,0,Savsi venac
-20015,15,Palata pravde,44.804614,20.453356,1,0,Savsi venac
-20016,16,Mostar,44.798616,20.448546,1,0,Savsi venac
-20017,17,Mostar,44.7987781,20.4488534,1,0,Savsi venac
-20018,18,Sajam,44.796509,20.442649,1,0,Savsi venac
-20019,19,Sajam,44.79645,20.442836,1,0,Savsi venac
-20020,20,Ruska,44.7952963094,20.4382570088,1,0,Savsi venac
-20021,21,Ruska,44.795119,20.437785,1,0,Savsi venac
-20022,22,Gospodarska mehana,44.79373,20.431189,1,0,Savsi venac
-20023,23,Gospodarska mehana,44.793754,20.431399,1,0,Savsi venac
-20067,67,Trg Slavija /Nemanjina/,44.803494,20.464055,1,0,Savsi venac
-20068,68,Trg Slavija /Nemanjina/,44.803196,20.464338,1,0,Savsi venac
-20069,69,Savski trg,44.807624,20.457282,1,0,Savsi venac
-20070,70,Savski trg,44.807172,20.457834,1,0,Savsi venac
-20075,75,Dinarska,44.787769,20.462383,1,0,Savsi venac
-20113,113,RK Beograđanka,44.806186,20.463736,1,0,Savsi venac
-20152,152,Zvečanska,44.788623,20.465725,1,0,Savsi venac
-20153,153,Trg oslobođenja,44.787189,20.466317,1,0,Vozdovac
-20154,154,Trg oslobođenja,44.786173,20.467388,1,0,Vozdovac
-20156,156,Bože Jankovića,44.783613,20.470349,1,0,Vozdovac
-20157,157,Kralja Vladimira,44.782068,20.471433,1,0,Vozdovac
-20158,158,Kralja Vladimira,44.781682,20.471822,1,0,Vozdovac
-20159,159,Vitanovačka,44.777108,20.47451,1,0,Vozdovac
-20160,160,Vitanovačka,44.777336,20.47457,1,0,Vozdovac
-20161,161,Petrovačka,44.775205,20.475425,1,0,Vozdovac
-20163,163,Nikšićka,44.771479,20.477921,1,0,Vozdovac
-20164,164,Nikšićka,44.773039,20.477145,1,0,Vozdovac
-20165,165,Visoka škola elektrotehnike,44.768438,20.479561,1,0,Vozdovac
-20166,166,Visoka škola elektrotehnike,44.769181,20.479078,1,0,Vozdovac
-20167,167,Saobraćajni fakultet,44.765168,20.482518,1,0,Vozdovac
-20168,168,Saobraćajni fakultet,44.765954,20.48222,1,0,Vozdovac
-20169,169,Voždovac,44.7608213,20.4847029,1,0,Vozdovac
-20170,170,Banjica,44.757215,20.478068,1,0,Vozdovac
-20171,171,Banjica,44.757337,20.477674,1,0,Vozdovac
-20172,172,Vračarska,44.757012,20.481255,1,0,Vozdovac
-20173,173,Vračarska,44.757188,20.48083,1,0,Vozdovac
-20174,174,Voždovac,44.761379,20.484268,1,0,Vozdovac
-20175,175,Voždovac,44.761134,20.48408,1,0,Vozdovac
-20213,213,Škola Vojislav Ilić,44.790817,20.497958,1,0,Vozdovac
-20215,215,Rimska,44.787447,20.499712,1,0,Vozdovac
-20216,216,Rimska,44.787129,20.500129,1,0,Vozdovac
-20218,218,Šumice,44.783979,20.501297,1,0,Vozdovac
-20229,229,Bačvanska,44.7910103332,20.4943766528,1,0,Vozdovac
-20230,230,Bačvanska,44.7908791254,20.4937880208,1,0,Vozdovac
-20231,231,Grčića Milenka,44.79147,20.490838,1,0,Vozdovac
-20232,232,Grčića Milenka,44.791638,20.489302,1,0,Vozdovac
-20233,233,Kruševačka,44.790556,20.484853,1,0,Vozdovac
-20234,234,Kruševačka,44.790794,20.485508,1,0,Vozdovac
-20258,258,Šumice,44.782861,20.501421,1,0,Vozdovac
-20259,259,Vladimira Tomanovića,44.781869,20.50207,1,0,Vozdovac
-20260,260,Medaković 2,44.774867,20.499771,1,0,Vozdovac
-20261,261,Medaković 2,44.77572,20.500228,1,0,Vozdovac
-20262,262,Svetozara Radojčića,44.7721651268,20.5022641693,1,0,Vozdovac
-20263,263,Svetozara Radojčića,44.77209,20.50274,1,0,Vozdovac
-20268,268,Admirala Geprata,44.806769,20.461393,1,0,Savsi venac
-20270,270,Birčaninova,44.805064,20.459619,1,0,Savsi venac
-20271,271,Miloša Pocerca,44.802275,20.455919,1,0,Savsi venac
-20272,272,Višegradska,44.801737,20.455691,1,0,Savsi venac
-20273,273,Železnička stanica BGD centar,44.793153,20.450035,1,0,Savsi venac
-20274,274,Ortopedski zavod,44.795163,20.448795,1,0,Savsi venac
-20275,275,Muzej Jugoslavije,44.789679,20.454349,1,0,Savsi venac
-20276,276,Muzej Jugoslavije,44.791009,20.453387,1,0,Savsi venac
-20277,277,Stadion Partizan,44.78722,20.456972,1,0,Savsi venac
-20278,278,Stadion Partizan,44.786079,20.457649,1,0,Savsi venac
-20279,279,Bolnica Dragiša Mišović,44.777537,20.458143,1,0,Savsi venac
-20280,280,Bolnica Dragiša Mišović,44.77768,20.458509,1,0,Savsi venac
-20281,281,Paje Adamova,44.7727202712,20.4626621687,1,0,Savsi venac
-20282,282,Paje Adamova,44.773786,20.461931,1,0,Savsi venac
-20283,283,Vojna akademija,44.769358,20.466124,1,0,Savsi venac
-20284,284,Vojna akademija,44.769944,20.46567,1,0,Savsi venac
-20285,285,Vojnomedicinska akademija,44.765598,20.470142,1,0,Vozdovac
-20286,286,Vojnomedicinska akademija,44.766599,20.469451,1,0,Vozdovac
-20287,287,Plivalište Banjica,44.763028,20.47246,1,0,Savsi venac
-20288,288,Plivalište Banjica,44.763997,20.471788,1,0,Vozdovac
-20289,289,Paunova,44.759898,20.476307,1,0,Vozdovac
-20290,290,"Železnička stanica ""BGD centar""",44.793403,20.450068,1,0,Savsi venac
-20291,291,Baštovanska,44.75628,20.476894,1,0,Vozdovac
-20292,292,Baštovanska,44.757101,20.477211,1,0,Vozdovac
-20293,293,Kragujevačkih đaka,44.7540821242,20.4775579994,1,0,Vozdovac
-20294,294,Kragujevačkih đaka,44.754857,20.477005,1,0,Vozdovac
-20295,295,Banjica 2,44.751671,20.480116,1,0,Vozdovac
-20296,296,Zeleni venac,44.8140885584,20.4556078599,1,0,Savsi venac
-20360,360,Zeleni venac,44.814294,20.456928,1,0,Savsi venac
-20380,380,Šumice,44.783669,20.49984,1,0,Vozdovac
-20381,381,Hotel Srbija,44.784151,20.493723,1,0,Vozdovac
-20382,382,Hotel Srbija,44.783954,20.496167,1,0,Vozdovac
-20383,383,Grčića Milenka,44.784387,20.486416,1,0,Vozdovac
-20384,384,Grčića Milenka,44.784212,20.4868,1,0,Vozdovac
-20385,385,Dušanovac /pošta/,44.784783,20.481276,1,0,Vozdovac
-20386,386,Dušanovac /pošta/,44.786401,20.479963,1,0,Vozdovac
-20388,388,Dom zdravlja Voždovac,44.787647,20.473824,1,0,Vozdovac
-20389,389,Stratimirovićeva,44.787884,20.475628,1,0,Vozdovac
-20390,390,Južni bulevar,44.7913664184,20.4685989896,1,0,Vozdovac
-20391,391,Franše DEperea,44.79093,20.468152,1,0,Vozdovac
-20392,392,Franše DEperea,44.7908625,20.4673424,1,0,Vozdovac
-20393,393,Deligradska,44.795798,20.457467,1,0,Savsi venac
-20394,394,Deligradska,44.7953206717,20.4574181472,1,0,Savsi venac
-20395,395,Mostar,44.797846,20.450609,1,0,Savsi venac
-20396,396,Mostar,44.797491,20.450664,1,0,Savsi venac
-20426,426,Vojislava Ilića,44.771878,20.504256,1,0,Vozdovac
-20427,427,Vojislava Ilića,44.7717,20.504278,1,0,Vozdovac
-20428,428,Zaplanjska,44.768815,20.500574,1,0,Vozdovac
-20429,429,Zaplanjska,44.768538,20.500741,1,0,Vozdovac
-20430,430,Naselje Braće Jerković,44.765013,20.499763,1,0,Vozdovac
-20431,431,Naselje Braće Jerković,44.76567,20.50025,1,0,Vozdovac
-20432,432,Braće Jerković (Mitrovo brdo),44.763134,20.4975,1,0,Vozdovac
-20433,433,Braće Jerković (Mitrovo brdo),44.763647,20.498667,1,0,Vozdovac
-20436,436,SC Sport eko,44.76463,20.493007,1,0,Vozdovac
-20437,437,SC Sport eko,44.764134,20.493518,1,0,Vozdovac
-20438,438,Jovana Bijelića,44.767853,20.490277,1,0,Vozdovac
-20439,439,Jovana Bijelića,44.768657,20.489562,1,0,Vozdovac
-20440,440,Meštrovićeva,44.77125,20.488091,1,0,Vozdovac
-20441,441,Meštrovićeva,44.7723163268,20.487184399,1,0,Vozdovac
-20442,442,Darvinova,44.772854,20.482304,1,0,Vozdovac
-20443,443,Darvinova,44.771569,20.483153,1,0,Vozdovac
-20444,444,Predraga Milojevića,44.775924,20.481285,1,0,Vozdovac
-20445,445,Predraga Milojevića,44.7750747561,20.4815353885,1,0,Vozdovac
-20446,446,Vitanovačka,44.779056,20.479743,1,0,Vozdovac
-20447,447,Vitanovačka,44.779544,20.479334,1,0,Vozdovac
-20448,448,Ljubićka (Univerzitet Singidunum),44.782846,20.47723,1,0,Vozdovac
-20449,449,Ljubićka (Univerzitet Singidunum),44.7825713,20.4773245,1,0,Vozdovac
-20450,450,Prešernova,44.78591,20.473136,1,0,Vozdovac
-20451,451,Prešernova,44.785251,20.474186,1,0,Vozdovac
-20452,452,Trg oslobođenja,44.7876,20.466393,1,0,Vozdovac
-20478,478,Savski trg (Savska),44.80691,20.455408,1,0,Savsi venac
-20493,493,Mostar,44.798788,20.449177,1,0,Savsi venac
-20494,494,Mostar,44.7981847359,20.4489129159,1,0,Savsi venac
-20495,495,Sajam,44.796413,20.44137,1,0,Savsi venac
-20496,496,Sajam,44.7963526039,20.4421144469,1,0,Savsi venac
-20497,497,Ruska,44.795092,20.435928,1,0,Savsi venac
-20498,498,Ruska,44.795291,20.43821,1,0,Savsi venac
-20499,499,Gospodarska mehana,44.794482,20.433663,1,0,Savsi venac
-20500,500,Petlja Radnička,44.792436,20.426558,1,0,Savsi venac
-20501,501,Petlja Radnička,44.7923345276,20.4271121778,1,0,Savsi venac
-20542,542,Bebelova,44.7589360183,20.4835150178,1,0,Vozdovac
-20543,543,Bebelova,44.75865,20.483356,1,0,Vozdovac
-20559,559,Tetovska,44.789437,20.48052,1,0,Vozdovac
-20560,560,Tetovska,44.790167,20.479981,1,0,Vozdovac
-20561,561,Dušanovac /pošta/,44.785891,20.482219,1,0,Vozdovac
-20562,562,Dušanovac /pošta/,44.786001,20.48246,1,0,Vozdovac
-20563,563,Husova,44.783954,20.48044,1,0,Vozdovac
-20564,564,Husova,44.783881,20.479699,1,0,Vozdovac
-20565,565,Pive Karamatijevića,44.7658909,20.4913365,1,0,Vozdovac
-20566,566,Pive Karamatijevića,44.766214,20.491303,1,0,Vozdovac
-20567,567,Voždovački kružni put,44.762633,20.490216,1,0,Vozdovac
-20568,568,Voždovački kružni put,44.762582,20.490583,1,0,Vozdovac
-20569,569,Preduzeće Izolacija,44.75917,20.494218,1,0,Vozdovac
-20570,570,Preduzeće Izolacija,44.76008,20.493532,1,0,Vozdovac
-20571,571,Preduzeće Petar Velebit,44.756084,20.497457,1,0,Vozdovac
-20572,572,Preduzeće Petar Velebit,44.756512,20.497272,1,0,Vozdovac
-20573,573,Dušana Jovanovića,44.753925,20.500036,1,0,Vozdovac
-20574,574,Dušana Jovanovića,44.754212,20.499976,1,0,Vozdovac
-20575,575,Put za kumodraško groblje,44.751807,20.5027088,1,0,Vozdovac
-20576,576,Put za kumodraško groblje,44.752407,20.502223,1,0,Vozdovac
-20577,577,Junska,44.749866,20.500562,1,0,Vozdovac
-20578,578,Junska,44.750037,20.501234,1,0,Vozdovac
-20579,579,Kumodraž 2,44.748648,20.497785,1,0,Vozdovac
-20580,580,Kumodraž 2,44.748996,20.499133,1,0,Vozdovac
-20587,587,Miška Jovanovića,44.782719,20.481833,1,0,Vozdovac
-20588,588,Miška Jovanovića,44.78246,20.482361,1,0,Vozdovac
-20589,589,Peke Pavlovića,44.7808992251,20.4863204644,1,0,Vozdovac
-20590,590,Peke Pavlovića,44.7810975941,20.4859098706,1,0,Vozdovac
-20591,591,MZ Milunke Savić,44.7770856375,20.4885738215,1,0,Vozdovac
-20592,592,MZ Milunke Savić,44.777574,20.488279,1,0,Vozdovac
-20593,593,Centralno groblje,44.774326,20.491767,1,0,Vozdovac
-20594,594,Centralno groblje,44.775238,20.490876,1,0,Vozdovac
-20595,595,Jovana Bijelića,44.770872,20.493763,1,0,Vozdovac
-20596,596,Jovana Bijelića,44.77197,20.493296,1,0,Vozdovac
-20597,597,Dragice Končar 1,44.769853,20.496332,1,0,Vozdovac
-20598,598,Dragice Končar 1,44.769823,20.496608,1,0,Vozdovac
-20599,599,Dragice Končar,44.76813,20.499809,1,0,Vozdovac
-20600,600,Dragice Končar,44.768411,20.499408,1,0,Vozdovac
-20601,601,Naselje Braće Jerković,44.765272,20.499893,1,0,Vozdovac
-20602,602,Naselje Braće Jerković,44.765385,20.500237,1,0,Vozdovac
-20638,638,Birčaninova,44.8006854,20.46552314,1,0,Savsi venac
-20640,640,Južni bulevar,44.790657,20.469907,1,0,Vozdovac
-20641,641,Stratimirovićeva,44.789464,20.472073,1,0,Vozdovac
-20642,642,GO Voždovac,44.787232,20.478204,1,0,Vozdovac
-20643,643,Dušanovac /pošta/,44.785993,20.481396,1,0,Vozdovac
-20644,644,Katarine Ivanović,44.77832,20.489803,1,0,Vozdovac
-20645,645,Katarine Ivanović,44.778606,20.489218,1,0,Vozdovac
-20646,646,Umljenovićeva,44.776993,20.493847,1,0,Vozdovac
-20647,647,Umljenovićeva,44.777562,20.493807,1,0,Vozdovac
-20648,648,Medaković 2,44.775364,20.497456,1,0,Vozdovac
-20649,649,Medaković 2,44.775149695,20.4980086621,1,0,Vozdovac
-20653,653,Dom zdravlja Šumice,44.7839471924,20.4918976828,1,0,Vozdovac
-20676,676,Milića Marinovića,44.755334,20.490075,1,0,Vozdovac
-20677,677,Milića Marinovića,44.756055,20.489132,1,0,Vozdovac
-20678,678,Beranska,44.752387,20.492349,1,0,Vozdovac
-20679,679,Beranska,44.7535574604,20.4917976546,1,0,Vozdovac
-20680,680,Kalemarska,44.741874,20.500185,1,0,Vozdovac
-20681,681,Kumodraž 2,44.74871,20.495362,1,0,Vozdovac
-20682,682,Institut Torlak,44.74563,20.497531,1,0,Vozdovac
-20683,683,Institut Torlak,44.746007,20.497381,1,0,Vozdovac
-20684,684,Oktobarska,44.739755,20.502777,1,0,Vozdovac
-20685,685,Oktobarska,44.740498,20.501648,1,0,Vozdovac
-20688,688,MZ Kumodraž,44.738986,20.507585,1,0,Vozdovac
-20689,689,MZ Kumodraž,44.738958,20.506951,1,0,Vozdovac
-20690,690,Zemljoradnička,44.739808,20.510415,1,0,Vozdovac
-20691,691,Zemljoradnička,44.739719,20.510125,1,0,Vozdovac
-20692,692,Kovačka,44.74132,20.513553,1,0,Vozdovac
-20693,693,Kovačka,44.741151,20.512353,1,0,Vozdovac
-20694,694,Kumodraž 1,44.742104,20.515795,1,0,Vozdovac
-20695,695,Kumodraž 1,44.742568013,20.5159667564,1,0,Vozdovac
-20705,705,Voždovac,44.760915,20.484898,1,0,Vozdovac
-20706,706,Palata pravde,44.804391,20.452884,1,0,Savsi venac
-20744,744,Šumice,44.784036,20.50065,1,0,Vozdovac
-20747,747,Vatrosprem,44.764842,20.487771,1,0,Vozdovac
-20748,748,Vatrosprem,44.764754,20.488137,1,0,Vozdovac
-20749,749,Cvetna,44.742061,20.504294,1,0,Vozdovac
-20750,750,Kumodraž 1,44.744118,20.501233,1,0,Vozdovac
-20751,751,Trg oslobođenja,44.787079,20.464046,1,0,Savsi venac
-20752,752,Trg oslobođenja,44.787337,20.464447,1,0,Savsi venac
-20753,753,Stadion Rajko Mitić,44.784137,20.46273,1,0,Savsi venac
-20754,754,Stadion Rajko Mitić,44.7830140487,20.463008235,1,0,Savsi venac
-20755,755,Šekspirova,44.78149,20.459982,1,0,Savsi venac
-20756,756,Narodnog heroja Milana Tepića,44.779629,20.458637,1,0,Savsi venac
-20757,757,Šolina,44.771429,20.454123,1,0,Savsi venac
-20758,758,Šolina,44.771752,20.454531,1,0,Savsi venac
-20759,759,Baje Pivljanina,44.769559,20.455359,1,0,Savsi venac
-20760,760,Baje Pivljanina,44.769526,20.455779,1,0,Savsi venac
-20761,761,Dedinje /Ortopedska bolnica/,44.766872,20.462308,1,0,Savsi venac
-20762,762,Dedinje /Ortopedska bolnica/,44.767415,20.462032,1,0,Savsi venac
-20770,770,Kozjačka,44.79372,20.447831,1,0,Savsi venac
-20773,773,Topčiderska zvezda,44.789342,20.443873,1,0,Savsi venac
-20774,774,Topčiderska zvezda,44.788756,20.444243,1,0,Savsi venac
-20775,775,Vase Pelagića,44.789016,20.440898,1,0,Savsi venac
-20776,776,Vase Pelagića,44.788729,20.440855,1,0,Savsi venac
-20777,777,Vojislava Vučkovića,44.791759,20.441502,1,0,Savsi venac
-20778,778,Vojislava Vučkovića,44.7926483804,20.4418739676,1,0,Savsi venac
-20779,779,Senjačka,44.794346,20.442596,1,0,Savsi venac
-20780,780,Topčidersko brdo /Senjak/,44.795738,20.443086,1,0,Savsi venac
-20830,830,Škola Vojislav Ilić,44.791254,20.496676,1,0,Vozdovac
-20831,831,Škola Vojislav Ilić,44.7913483126,20.4968607086,1,0,Vozdovac
-20845,845,Trg oslobođenja,44.785033,20.465819,1,0,Vozdovac
-20846,846,Trg oslobođenja,44.787025,20.465937,1,0,Vozdovac
-20847,847,Veljka Lukića Kurjaka,44.779425,20.468566,1,0,Vozdovac
-20848,848,Veljka Lukića Kurjaka,44.7801287397,20.4683668049,1,0,Vozdovac
-20849,849,Atletska dvorana,44.776296,20.472682,1,0,Vozdovac
-20850,850,Atletska dvorana,44.777576,20.471665,1,0,Vozdovac
-20851,851,Fakultet organizacionih nauka,44.7704322,20.4759382,1,0,Vozdovac
-20852,852,Fakultet organizacionih nauka,44.771388,20.47568,1,0,Vozdovac
-20853,853,Crkva Sv. Vasilija Ostroškog,44.762438,20.479207,1,0,Vozdovac
-20854,854,Crkva Sv. Vasilija Ostroškog,44.762282,20.479652,1,0,Vozdovac
-20855,855,Paunova,44.761184,20.475101,1,0,Vozdovac
-20856,856,Paunova,44.760877,20.476944,1,0,Vozdovac
-20857,857,Pet solitera,44.759241,20.472999,1,0,Vozdovac
-20858,858,Pet solitera,44.760164,20.473194,1,0,Vozdovac
-20859,859,Mosorska,44.7652,20.477938,1,0,Vozdovac
-20860,860,Mosorska,44.765612,20.478146,1,0,Vozdovac
-20861,861,Raška,44.754654,20.468089,1,0,Savsi venac
-20862,862,Raška,44.754504,20.47015,1,0,Vozdovac
-20907,907,Bulevar Peka Dapčevića,44.762772,20.489376,1,0,Vozdovac
-20908,908,Bulevar Peka Dapčevića,44.763244,20.49051,1,0,Vozdovac
-20909,909,Trošarina,44.761578,20.48332,1,0,Vozdovac
-20910,910,Trošarina,44.761298,20.483172,1,0,Vozdovac
-20912,912,Nemanjina,44.807923,20.458359,1,0,Savsi venac
-20913,913,Drinska,44.800898,20.451863,1,0,Savsi venac
-20925,925,Trg Slavija /Nemanjina/,44.803415,20.464396,1,0,Savsi venac
-20926,926,Trg Slavija /Nemanjina/,44.803013,20.464485,1,0,Savsi venac
-20933,933,Zeleni venac,44.813812,20.457314,1,0,Savsi venac
-20934,934,Zeleni venac,44.813919,20.456424,1,0,Savsi venac
-20936,936,Miloša Pocerca,44.803524,20.455009,1,0,Savsi venac
-21008,1008,Zeleni venac,44.813874,20.45662,1,0,Savsi venac
-21041,1041,Železnička stanica BGD centar,44.792705,20.453811,1,0,Savsi venac
-21043,1043,Bulevar kneza Aleksandra Karađorđevića,44.790013,20.456022,1,0,Savsi venac
-21044,1044,Bulevar kneza Aleksandra Karađorđevića,44.789854,20.456013,1,0,Savsi venac
-21047,1047,Zeleni venac,44.8141326611,20.4556311596,1,0,Savsi venac
-21049,1049,Zeleni venac,44.814007,20.456989,1,0,Savsi venac
-21208,1208,Pukovnika Petra Mišića,44.757848,20.495601,1,0,Vozdovac
-21216,1216,Kneza Miloša,44.805257,20.461305,1,0,Savsi venac
-21217,1217,Kneza Miloša,44.805373,20.460656,1,0,Savsi venac
-21218,1218,Savski trg,44.807112,20.457736,1,0,Savsi venac
-21219,1219,Durmitorska,44.8021285,20.451025,1,0,Savsi venac
-21563,1563,Kefalonijska,44.730462,20.483233,1,0,Vozdovac
-21597,1597,Voždovac,44.7608941,20.4838843,1,0,Vozdovac
-21598,1598,Voždovac,44.760845,20.483878,1,0,Vozdovac
-21599,1599,Banjica 2,44.75176114,20.48031371,1,0,Vozdovac
-21600,1600,Banjica 2,44.752034,20.480258,1,0,Vozdovac
-21601,1601,Riste Stefanovića,44.750208,20.479464,1,0,Vozdovac
-21602,1602,Riste Stefanovića,44.749943,20.480635,1,0,Vozdovac
-21603,1603,Voje Radića,44.746755,20.47697,1,0,Vozdovac
-21604,1604,Voje Radića,44.746316,20.477307,1,0,Vozdovac
-21605,1605,Jajinci /Dom zdravlja/,44.740136,20.486217,1,0,Vozdovac
-21606,1606,Jajinci /Dom zdravlja/,44.741255,20.485251,1,0,Vozdovac
-21607,1607,Milutina Miljkovića,44.735296,20.483842,1,0,Vozdovac
-21608,1608,Milutina Miljkovića,44.73506,20.483843,1,0,Vozdovac
-21609,1609,Spomen park Jajinci,44.727217,20.486418,1,0,Vozdovac
-21610,1610,Spomen park Jajinci,44.729571,20.484277,1,0,Vozdovac
-21611,1611,Rakovica selo (spomen česma),44.7265098329,20.4950693067,1,0,Vozdovac
-21612,1612,Rakovica selo (spomen česma),44.7264296865,20.4943901979,1,0,Vozdovac
-21613,1613,Rakovica selo,44.72161,20.498225,1,0,Vozdovac
-21614,1614,Rakovica selo,44.721967,20.497447,1,0,Vozdovac
-21615,1615,Kružni put,44.718743,20.503986,1,0,Vozdovac
-21616,1616,Kružni put,44.719265,20.504165,1,0,Vozdovac
-21617,1617,Beli potok /Kumbara/,44.710782,20.506097,1,0,Vozdovac
-21618,1618,Beli potok /Kumbara/,44.7108029,20.5062134,1,0,Vozdovac
-21619,1619,Pošta,44.701192,20.504215,1,0,Vozdovac
-21620,1620,Pošta,44.7017,20.504911,1,0,Vozdovac
-21621,1621,Avala,44.696209,20.501839,1,0,Vozdovac
-21622,1622,Avala,44.696667,20.502038,1,0,Vozdovac
-21623,1623,MZ Pinosava,44.695421,20.493019,1,0,Vozdovac
-21624,1624,MZ Pinosava,44.6954679201,20.4938840098,1,0,Vozdovac
-21625,1625,OŠ Vasa Čarapić,44.6950506683,20.4891881482,1,0,Vozdovac
-21626,1626,OŠ Vasa Čarapić,44.694949,20.489372,1,0,Vozdovac
-21627,1627,Zadruga,44.696749,20.483957,1,0,Vozdovac
-21628,1628,Zadruga,44.696745,20.4835,1,0,Vozdovac
-21629,1629,Groblje,44.696427,20.47877,1,0,Vozdovac
-21630,1630,Put za Beli potok,44.70638,20.509221,1,0,Vozdovac
-21631,1631,Put za Beli potok,44.7066461902,20.5090318356,1,0,Vozdovac
-21632,1632,Beli potok /ulaz/,44.7037437382,20.5133849387,1,0,Vozdovac
-21633,1633,Beli potok /ulaz/,44.704387,20.514956,1,0,Vozdovac
-21634,1634,Beli potok /centar/,44.705361,20.51867,1,0,Vozdovac
-21635,1635,OŠ Vojvoda Putnik,44.667184,20.498912,1,0,Vozdovac
-21636,1636,Minel 3,44.6686430124,20.4917982643,1,0,Vozdovac
-21637,1637,Minel 3,44.668498,20.492195,1,0,Vozdovac
-21638,1638,Minel 2,44.667031,20.488338,1,0,Vozdovac
-21651,1651,Minel 2,44.6673185317,20.4888159331,1,0,Vozdovac
-21691,1691,Banjica 2,44.752064,20.479859,1,0,Vozdovac
-21726,1726,Savski trg (Savska),44.8072210644,20.4552818515,1,0,Savsi venac
-21730,1730,Vaznesenjska crkva,44.807888,20.46216,1,0,Savsi venac
-21779,1779,Naselje Česma,44.6640793307,20.4851865411,1,0,Vozdovac
-21880,1880,Zeleni venac,44.814048,20.456686,1,0,Savsi venac
-21911,1911,Naselje Česma,44.664135,20.485645,1,0,Vozdovac
-21912,1912,Bela reka,44.6574714584,20.4746006454,1,0,Vozdovac
-21913,1913,Kolonija,44.6661617,20.5037684,1,0,Vozdovac
-21914,1914,Kolonija,44.6661076004,20.5037981632,1,0,Vozdovac
-21933,1933,Baza Voždovac,44.779018,20.497181,1,0,Vozdovac
-21952,1952,Save Jovanovića,44.742495,20.483385,1,0,Vozdovac
-21994,1994,Pedagoška akademija,44.781708,20.457972,1,0,Savsi venac
-21995,1995,Pedagoška akademija,44.782607,20.458037,1,0,Savsi venac
-21997,1997,Sanatorijum,44.679064,20.50578,1,0,Vozdovac
-21998,1998,Sanatorijum,44.67922,20.505639,1,0,Vozdovac
-21999,1999,Čaršija,44.672676,20.502956,1,0,Vozdovac
-22000,2000,Čaršija,44.673066,20.503253,1,0,Vozdovac
-22001,2001,Kolonija,44.666202,20.504386,1,0,Vozdovac
-22002,2002,Kolonija,44.666280857,20.5042883638,1,0,Vozdovac
-22003,2003,Železnička stanica Ripanj,44.661774,20.508194,1,0,Vozdovac
-22004,2004,Železnička stanica Ripanj,44.662194,20.507869,1,0,Vozdovac
-22005,2005,Put za Milovanoviće,44.657785,20.511509,1,0,Vozdovac
-22006,2006,Put za Milovanoviće,44.657566,20.511728,1,0,Vozdovac
-22007,2007,Rašin majdan,44.649435,20.510309,1,0,Vozdovac
-22008,2008,Rašin majdan,44.649192,20.510346,1,0,Vozdovac
-22009,2009,Ripanj /brdo/,44.6429653379,20.5144331531,1,0,Vozdovac
-22010,2010,Ripanj /brdo/,44.643062,20.51432,1,0,Vozdovac
-22011,2011,Ripanj /centar/,44.638879,20.520183,1,0,Vozdovac
-22012,2012,Ripanj /centar/,44.639023,20.520137,1,0,Vozdovac
-22013,2013,Brđani /Simići/,44.631383,20.52093,1,0,Vozdovac
-22014,2014,Brđani /Simići/,44.631328,20.521092,1,0,Vozdovac
-22015,2015,Put za Žuti breg,44.624519,20.521244,1,0,Vozdovac
-22016,2016,Put za Žuti breg,44.624328,20.521312,1,0,Vozdovac
-22017,2017,Brđani /škola/,44.619817,20.511803,1,0,Vozdovac
-22018,2018,Brđani /škola/,44.6197891,20.5121884,1,0,Vozdovac
-22019,2019,Ripanj /Brđani/,44.616696,20.50175,1,0,Vozdovac
-22020,2020,Ripanj /Brđani/,44.6166194938,20.5011962858,1,0,Vozdovac
-22022,2022,Draženovac 1,44.615386,20.494127,1,0,Vozdovac
-22023,2023,Draženovac 1,44.61536,20.493774,1,0,Vozdovac
-22024,2024,Draženovac 2,44.616983,20.482086,1,0,Vozdovac
-22025,2025,Draženovac 2,44.616871,20.482367,1,0,Vozdovac
-22026,2026,Draženovac 3,44.6215416,20.4761729,1,0,Vozdovac
-22027,2027,Draženovac 3,44.621448,20.476048,1,0,Vozdovac
-22033,2033,Šumareva kuća,44.680339,20.518097,1,0,Vozdovac
-22034,2034,Šumareva kuća,44.680433,20.518393,1,0,Vozdovac
-22035,2035,Put za Zuce,44.680843,20.533408,1,0,Vozdovac
-22036,2036,Put za Zuce,44.680885,20.533005,1,0,Vozdovac
-22037,2037,Zuce (ulaz),44.685374,20.547462,1,0,Vozdovac
-22038,2038,Zuce (ulaz),44.685453,20.547372,1,0,Vozdovac
-22039,2039,Zuce /prodavnica/,44.690923,20.552617,1,0,Vozdovac
-22040,2040,Zuce /prodavnica/,44.690427,20.552162,1,0,Vozdovac
-22041,2041,Zuce /ambulanta/,44.6942828757,20.5528448328,1,0,Vozdovac
-22042,2042,Zuce /ambulanta/,44.693966,20.552712,1,0,Vozdovac
-22043,2043,Zuce /centar/,44.699007,20.556869,1,0,Vozdovac
-22044,2044,Zuce /centar/,44.698778,20.556907,1,0,Vozdovac
-22045,2045,Zuce /crkva/,44.70214,20.552764,1,0,Vozdovac
-22046,2046,Zuce /crkva/,44.7020079,20.5528324,1,0,Vozdovac
-22047,2047,Zuce /Brđani 1/,44.703472,20.545169,1,0,Vozdovac
-22048,2048,Zuce /Brđani 1/,44.703469,20.545335,1,0,Vozdovac
-22049,2049,Zuce /Brđani 2/,44.699498,20.542037,1,0,Vozdovac
-22050,2050,Zuce /Brđani 2/,44.699627,20.542325,1,0,Vozdovac
-22051,2051,Zuce,44.696923,20.540102,1,0,Vozdovac
-22128,2128,Farmaceutski fakultet,44.747441,20.496061,1,0,Vozdovac
-22130,2130,Save Jovanovića,44.742635,20.483178,1,0,Vozdovac
-22170,2170,OŠ Vasa Čarapić,44.704794,20.511203,1,0,Vozdovac
-22171,2171,OŠ Vasa Čarapić,44.705029,20.51128,1,0,Vozdovac
-22172,2172,Beli potok /centar/,44.70557,20.51902,1,0,Vozdovac
-22173,2173,Braće Jakovljević,44.7080227469,20.5215760264,1,0,Vozdovac
-22174,2174,Braće Jakovljević,44.708233,20.521871,1,0,Vozdovac
-22175,2175,Glumačka,44.708907,20.52419,1,0,Vozdovac
-22176,2176,Glumačka,44.708964,20.52404,1,0,Vozdovac
-22177,2177,Beli potok,44.709253,20.526837,1,0,Vozdovac
-22178,2178,Beli potok,44.709363,20.527094,1,0,Vozdovac
-22199,2199,Kumodraž,44.744759,20.518157,1,0,Vozdovac
-22200,2200,Kumodraž,44.744893,20.518252,1,0,Vozdovac
-22248,2248,Kamenička,44.811825,20.456225,1,0,Savsi venac
-22249,2249,Kalemarska,44.7423730128,20.4997056926,1,0,Vozdovac
-22250,2250,MZ Kumodraž,44.738659,20.506417,1,0,Vozdovac
-22258,2258,Put za Brest,44.621259,20.518875,1,0,Vozdovac
-22259,2259,Put za Brest,44.621447,20.519364,1,0,Vozdovac
-22260,2260,Put za Lukiće,44.617609,20.507252,1,0,Vozdovac
-22261,2261,Put za Lukiće,44.616929,20.50643,1,0,Vozdovac
-22297,2297,Dugo polje,44.71581,20.492925,1,0,Vozdovac
-22300,2300,Dugo polje,44.715823,20.493703,1,0,Vozdovac
-22314,2314,Gučevska,44.792508,20.457979,1,0,Savsi venac
-22331,2331,Lipovački put,44.6298189724,20.4668648889,2,0,Vozdovac
-22332,2332,Lipovački put,44.630055,20.466461,2,0,Vozdovac
-22333,2333,Timočki put,44.634782,20.461941,2,0,Vozdovac
-22334,2334,Timočki put,44.634264,20.462498,2,0,Vozdovac
-22335,2335,Drenjak,44.6382863484,20.4572698474,2,0,Vozdovac
-22337,2337,Lipovački put 4 deo,44.6443456122,20.4534349999,2,0,Vozdovac
-22338,2338,Lipovački put 4 deo,44.644035,20.453487,2,0,Vozdovac
-22339,2339,Stara Lipovica,44.6444662543,20.4458291733,2,0,Vozdovac
-22340,2340,Stara Lipovica,44.644412,20.445981,2,0,Vozdovac
-22341,2341,Prvomajska,44.646965,20.436433,2,0,Vozdovac
-22342,2342,Prvomajska,44.646793,20.436726,2,0,Vozdovac
-22353,2353,Zeleni venac,44.813787,20.457561,1,0,Savsi venac
-22397,2397,Raskrsnica-Vrčin,44.6626104903,20.5434468399,1,0,Vozdovac
-22398,2398,Raskrsnica-Vrčin,44.662945,20.543366,1,0,Vozdovac
-22400,2400,Rasadnik,44.656221,20.549856,1,0,Vozdovac
-22403,2403,Prnjavor /škola/,44.632246,20.554246,1,0,Vozdovac
-22404,2404,Prnjavor /škola/,44.632257,20.55438,1,0,Vozdovac
-22405,2405,Trešnja,44.6206157187,20.5552430684,1,0,Vozdovac
-22406,2406,Trešnja,44.620864,20.555533,1,0,Vozdovac
-22407,2407,Avalski cvet,44.614859,20.556402,1,0,Vozdovac
-22408,2408,Avalski cvet,44.614921,20.55658,1,0,Vozdovac
-22409,2409,Trešnja /okretnica/,44.6084945049,20.5557731564,1,0,Vozdovac
-22410,2410,Kumodraž (Stepina kuća),44.742367,20.516088,1,0,Vozdovac
-22412,2412,Ripanj /centar/,44.637953,20.520593,1,0,Vozdovac
-22413,2413,Ripanj /centar/,44.637996,20.520391,1,0,Vozdovac
-22415,2415,Teodora Drajzera,44.7805659,20.4478389,1,0,Savsi venac
-22416,2416,Pivljanina Baje,44.765736,20.454451,1,0,Savsi venac
-22417,2417,Milana Blagojevića Španca,44.757929,20.452569,1,0,Savsi venac
-22418,2418,Pere Velimirovića,44.757843,20.459906,1,0,Savsi venac
-22419,2419,Milana Blagojevića Španca,44.75808,20.451655,1,0,Savsi venac
-22420,2420,Pivljanina Baje,44.765882,20.454556,1,0,Savsi venac
-22422,2422,Teodora Drajzera,44.7806973,20.4469366,1,0,Savsi venac
-22425,2425,Srednji Prnjavor,44.641178,20.551804,1,0,Vozdovac
-22438,2438,IV beogradska gimnazija,44.7790635,20.4555063,1,0,Savsi venac
-22439,2439,Teodora Drajzera 2,44.7805066,20.4498696,1,0,Savsi venac
-22440,2440,Teodora Drajzera 2,44.7803336,20.450616,1,0,Savsi venac
-22441,2441,IV beogradska gimnazija,44.7795964,20.4543047,1,0,Savsi venac
-22449,2449,Stepa Stepanović,44.75814,20.486261,1,0,Vozdovac
-22450,2450,Stepa Stepanović,44.757725,20.486798,1,0,Vozdovac
-22484,2484,Bulevar Peka Dapčevića,44.76925,20.484507,1,0,Vozdovac
-22485,2485,Bulevar Peka Dapčevića,44.769101,20.484744,1,0,Vozdovac
-22496,2496,Palata pravde,44.804998,20.453866,1,0,Savsi venac
-22498,2498,Durmitorska,44.802245,20.451601,1,0,Savsi venac
-22519,2519,Pivljanina Baje 1,44.760549,20.452988,1,0,Savsi venac
-22527,2527,Karagačka,44.681162,20.536793,1,0,Vozdovac
-22528,2528,Karagačka,44.680724,20.535666,1,0,Vozdovac
-22535,2535,Trešnja (škola),44.608731,20.556133,1,0,Vozdovac
-22545,2545,Kasarna /glavni ulaz/,44.683969,20.544866,1,0,Vozdovac
-22546,2546,Kasarna /glavni ulaz/,44.683946,20.544477,1,0,Vozdovac
-22569,2569,Pivljanina Baje 1,44.761397,20.453293,1,0,Savsi venac
-22582,2582,Topčiderski park,44.78225,20.440882,1,0,Savsi venac
-22583,2583,Topčiderski park,44.781761,20.441443,1,0,Savsi venac
-22589,2589,OŠ Vojvoda Putnik,44.667591,20.498434,1,0,Vozdovac
-22590,2590,Hajdučki Potok,44.66102,20.48102,1,0,Vozdovac
-22591,2591,Hajdučki Potok,44.660713,20.480428,1,0,Vozdovac
-22595,2595,Pukovnika Petra Mišića,44.758608,20.495059,1,0,Vozdovac
-22622,2622,Vojvode Vlahovića,44.762156,20.502104,1,0,Vozdovac
-22623,2623,Vojvode Vlahovića 1,44.761647,20.50571,1,0,Vozdovac
-22625,2625,Vojvode Vlahovića,44.762294,20.50185,1,0,Vozdovac
-22670,2670,Bolnica Dragiša Mišović,44.776752,20.459308,1,0,Savsi venac
-22674,2674,Topola,44.739953,20.504378,1,0,Vozdovac
-22689,2689,Topčiderski park,44.781121,20.438821,1,0,Savsi venac
-22720,2720,Naselje Stepa Stepanović,44.753588,20.496572,1,0,Vozdovac
-22721,2721,Generala Štefanika,44.7547058582,20.4968876675,1,0,Vozdovac
-22722,2722,Generala Štefanika,44.754964,20.496872,1,0,Vozdovac
-22723,2723,Generala Vladimira Kondića,44.756078,20.495252,1,0,Vozdovac
-22724,2724,Generala Vladimira Kondića,44.755804,20.495837,1,0,Vozdovac
-22725,2725,Pukovnika Petra Mišića,44.757654,20.493119,1,0,Vozdovac
-22726,2726,Pukovnika Petra Mišića,44.757045,20.493627,1,0,Vozdovac
-22727,2727,Timočke divizije,44.759115,20.490993,1,0,Vozdovac
-22728,2728,Timočke divizije,44.758858,20.491116,1,0,Vozdovac
-22729,2729,OŠ Danilo Kiš,44.760081,20.487813,1,0,Vozdovac
-22730,2730,OŠ Danilo Kiš,44.759898,20.488069,1,0,Vozdovac
-22752,2752,Triše Kaclerovića,44.786338,20.470978,1,0,Vozdovac
-22755,2755,Put za Ćumurane,44.626729,20.469711,1,0,Vozdovac
-22756,2756,Put za Ćumurane,44.6270876422,20.4695671833,1,0,Vozdovac
-22760,2760,MZ Ripanj,44.63944,20.52075,1,0,Vozdovac
-22761,2761,MZ Ripanj,44.63977,20.52083,1,0,Vozdovac
-22762,2762,Put za Kalajdžiće,44.642725,20.522123,1,0,Vozdovac
-22763,2763,Put za Kalajdžiće,44.64225,20.52196,1,0,Vozdovac
-22764,2764,Put za Nestoroviće,44.645627,20.522293,1,0,Vozdovac
-22765,2765,Put za Nestoroviće,44.645432,20.522239,1,0,Vozdovac
-22766,2766,Ripanj /groblje/,44.64789,20.52195,1,0,Vozdovac
-22784,2784,Pošta,44.709486,20.518526,1,0,Vozdovac
-22785,2785,Pošta,44.7094156,20.5181833,1,0,Vozdovac
-22786,2786,Saveza boraca,44.711378,20.518565,1,0,Vozdovac
-22787,2787,Saveza boraca,44.711313,20.518437,1,0,Vozdovac
-22788,2788,Beli potok /naselje Kolonija/,44.712684,20.518295,1,0,Vozdovac
-22789,2789,Beli potok /naselje Kolonija/,44.712532,20.518271,1,0,Vozdovac
-22794,2794,Trešnja /okretnica/,44.608556,20.555783,1,0,Vozdovac
-22795,2795,Put za Aluge,44.63573,20.52677,1,0,Vozdovac
-22796,2796,Put za Aluge,44.63621,20.52579,1,0,Vozdovac
-22797,2797,Pavićevac 1,44.636002,20.535726,1,0,Vozdovac
-22798,2798,Pavićevac 1,44.63616,20.536,1,0,Vozdovac
-22799,2799,Pavićevac 3,44.63319,20.54724,1,0,Vozdovac
-22800,2800,Pavićevac 3,44.63347,20.54633,1,0,Vozdovac
-22801,2801,Prnjavor /škola/,44.63292,20.55352,1,0,Vozdovac
-22802,2802,Dinarska,44.787687,20.462992,1,0,Savsi venac
-22820,2820,Pavićevac 2,44.634162,20.540679,1,0,Vozdovac
-22821,2821,Pavićevac 2,44.634248,20.540631,1,0,Vozdovac
-22841,2841,Flore Sends,44.7635896,20.4616454,1,0,Savsi venac
-22842,2842,Flore Sends,44.7638706,20.461866,1,0,Savsi venac
-22849,2849,Ortopedski zavod,44.79322,20.449598,1,0,Savsi venac
-22856,2856,Beli potok (Igralište),44.711887,20.519756,1,0,Vozdovac
-22857,2857,Saveza boraca 1,44.707622,20.518145,1,0,Vozdovac
-22858,2858,Saveza boraca 1,44.707458,20.518485,1,0,Vozdovac
-22861,2861,Dedinje (Ortopedska bolnica),44.766198,20.463558,1,0,Savsi venac
-22862,2862,Dedinje (Ortopedska bolnica),44.766301,20.463976,1,0,Savsi venac
-22863,2863,Miloja Đaka,44.764545,20.459308,1,0,Savsi venac
-22864,2864,Miloja Đaka,44.76399,20.459769,1,0,Savsi venac
-22865,2865,Omladinska,44.767971,20.458644,1,0,Savsi venac
-22866,2866,Omladinska,44.767827,20.4585,1,0,Savsi venac
-22873,2873,Zemljoradnička (ulaz),44.73916,20.511266,1,0,Vozdovac
-22874,2874,Zemljoradnička (ulaz),44.739415,20.510471,1,0,Vozdovac
-22875,2875,Đurđevdanska,44.736836,20.513054,1,0,Vozdovac
-22876,2876,Đurđevdanska,44.736641,20.513137,1,0,Vozdovac
-22877,2877,Zabran Torlak,44.733679,20.510893,1,0,Vozdovac
-22878,2878,Zabran Torlak,44.734096,20.511239,1,0,Vozdovac
-22879,2879,Put za razbojište,44.730903,20.511312,1,0,Vozdovac
-22880,2880,Put za razbojište,44.731424,20.511242,1,0,Vozdovac
-22881,2881,Rakovica selo (Gornji kraj),44.724937,20.507787,1,0,Vozdovac
-22882,2882,Rakovica selo (Gornji kraj),44.725526,20.507603,1,0,Vozdovac
-22883,2883,Zemljoradnička (izlaz) - Osečinska,44.7228443318,20.505114731,1,0,Vozdovac
-22884,2884,Zemljoradnička (izlaz) - Osečinska,44.723309,20.50498,1,0,Vozdovac
-22885,2885,Kružni put,44.719265,20.504441,1,0,Vozdovac
-22890,2890,Petrovdanska,44.738089,20.513503,1,0,Vozdovac
-22891,2891,Petrovdanska,44.738168,20.513365,1,0,Vozdovac
-22892,2892,Pošta,44.702049,20.504565,1,0,Vozdovac
-22893,2893,Pošta,44.702192,20.504014,1,0,Vozdovac
-22894,2894,1. Nova,44.702296,20.500628,1,0,Vozdovac
-22895,2895,1. Nova,44.702337,20.499567,1,0,Vozdovac
-22896,2896,6. Nova,44.703081,20.496323,1,0,Vozdovac
-22897,2897,6. Nova,44.703407,20.495512,1,0,Vozdovac
-22898,2898,Institut Jaroslav Černi,44.704424,20.490868,1,0,Vozdovac
-22903,2903,Železnička stanica Beograd centar - Terminus (pola,44.792745,20.454287,1,0,Savsi venac
-22904,2904,Gučevska,44.792488,20.457577,1,0,Savsi venac
-22906,2906,Toplice Milana,44.780741,20.498293,1,0,Vozdovac
-22907,2907,Vladimira Tomanovića,44.781487,20.500277,1,0,Vozdovac
-22908,2908,IKEA,44.709915,20.561189,1,0,Vozdovac
-22913,2913,Astrid Lindgren,44.703593,20.572505,1,0,Vozdovac
-22933,2933,Timočki put (ulaz),44.652459,20.510703,1,0,Vozdovac
-22934,2934,Timočki put (ulaz),44.652948,20.511181,1,0,Vozdovac
-22935,2935,Timočki put 2. deo,44.6484348239,20.5053879972,1,0,Vozdovac
-22936,2936,Timočki put 2. deo,44.648401,20.505462,1,0,Vozdovac
-22937,2937,Livadice,44.64785,20.497473,1,0,Vozdovac
-22938,2938,Livadice,44.647829,20.49791,1,0,Vozdovac
-22939,2939,Timočki put (srednji deo),44.64806,20.494179,1,0,Vozdovac
-22940,2940,Timočki put (srednji deo),44.648139,20.494631,1,0,Vozdovac
-22941,2941,Oklisak - trafo,44.644346,20.493106,1,0,Vozdovac
-22942,2942,Oklisak - trafo,44.644772,20.493407,1,0,Vozdovac
-22943,2943,Palanački potok,44.6413857407,20.4876445234,1,0,Vozdovac
-22944,2944,Palanački potok,44.641411,20.487774,1,0,Vozdovac
-22945,2945,Put za Zabran,44.637677,20.472531,1,0,Vozdovac
-22946,2946,Put za Zabran,44.637505,20.471768,1,0,Vozdovac
-22947,2947,Timočki put (izlaz),44.6362683723,20.4656775123,1,0,Vozdovac
-22948,2948,Timočki put (izlaz),44.63616,20.466208,1,0,Vozdovac
-22949,2949,Olge Jojić,44.74388,20.47561,1,0,Vozdovac
-22950,2950,Milke Bosnić,44.741576,20.47537,1,0,Vozdovac
-22951,2951,Ane Dobeš,44.73906,20.47684,1,0,Vozdovac
-22952,2952,Milutina Miljkovića,44.736364,20.477519,1,0,Vozdovac
-22953,2953,Donje naselje,44.73485,20.47552,1,0,Vozdovac
-22954,2954,Vukosave Oljače,44.731248,20.479174,1,0,Vozdovac
-22955,2955,Olimpska,44.729636,20.482066,1,0,Vozdovac
-22956,2956,Torlački vis,44.733864,20.494744,1,0,Vozdovac
-22957,2957,Brdska,44.736099,20.498433,1,0,Vozdovac
-22958,2958,Šljivarska,44.73878,20.50208,1,0,Vozdovac
-22963,2963,Šljivarska,44.73885,20.50202,1,0,Vozdovac
-22964,2964,Brdska,44.73627,20.49889,1,0,Vozdovac
-22965,2965,Torlački vis,44.73429,20.49492,1,0,Vozdovac
-22966,2966,Olimpska,44.730022,20.481594,1,0,Vozdovac
-22967,2967,Vukosave Oljače,44.731602,20.478923,1,0,Vozdovac
-22968,2968,Donje naselje,44.73464,20.47581,1,0,Vozdovac
-22969,2969,Milutina Miljkovića,44.736571,20.47788,1,0,Vozdovac
-22970,2970,Ane Dobeš,44.738816,20.477237,1,0,Vozdovac
-22971,2971,Milke Bosnić,44.74191,20.475744,1,0,Vozdovac
-22972,2972,Olge Jojić,44.744391,20.475839,1,0,Vozdovac
-22973,2973,Timočki put,44.635041,20.461822,1,0,Vozdovac
-22974,2974,Timočki put,44.635137,20.462185,1,0,Vozdovac
-22978,2978,Timočki put 1.deo,44.649814,20.507189,1,0,Vozdovac
-22979,2979,Timočki put 1.deo,44.649926,20.50744,1,0,Vozdovac
-22984,2984,Delovi - prilaz,44.69953,20.457695,1,0,Vozdovac
-22985,2985,Delovi - prilaz,44.699531,20.457331,1,0,Vozdovac
-22986,2986,Nova 3 - prilaz,44.699099,20.459119,1,0,Vozdovac
-22987,2987,Nova 3 - prilaz,44.69927,20.45909,1,0,Vozdovac
-22988,2988,Resnik (Patin majdan),44.69693,20.46109,1,0,Vozdovac
-23018,3018,Železnička stanica Topčider,44.77695,20.437105,1,0,Savsi venac
-23022,3022,Medaković 2,44.77711,20.499609,1,0,Vozdovac
-23025,3025,Petlja Radnička,44.791008,20.4271,1,0,Savsi venac
-23026,3026,Petlja Radnička,44.791391,20.427398,1,0,Savsi venac
-23029,3029,Petlja Radnička,44.792503,20.426776,1,0,Savsi venac
-23030,3030,Petlja Radnička,44.791959,20.426947,1,0,Savsi venac
-23033,3033,Groblje,44.696364,20.478441,1,0,Vozdovac
-23034,3034,Donji kraj,44.6962776536,20.4753967521,1,0,Vozdovac
-23035,3035,Donji kraj,44.696056,20.474956,1,0,Vozdovac
-23036,3036,Pinosava,44.6958123734,20.4708185657,1,0,Vozdovac
-23037,3037,Put za Beli potok,44.706297,20.508603,1,0,Vozdovac
-23038,3038,Put za Beli potok,44.7076824687,20.5083623178,1,0,Vozdovac
-23050,3050,KC Srbije,44.8008,20.46039,1,0,Savsi venac
-23051,3051,Pasterova,44.79913,20.4627,1,0,Savsi venac
-23097,3097,Veselina Čajkanovića,44.771901,20.504959,1,0,Vozdovac
-23098,3098,Narednika Dragutina Radakovića,44.746446,20.521139,1,0,Vozdovac
-23099,3099,Narednika Dragutina Radakovića,44.746048,20.520817,1,0,Vozdovac
-23104,3104,Savski park,44.806108,20.451231,1,0,Savsi venac
-23105,3105,Savski park,44.807627,20.45164,1,0,Savsi venac
-23106,3106,Kula Beograd,44.80299,20.448056,1,0,Savsi venac
-23107,3107,Kula Beograd,44.803314,20.449217,1,0,Savsi venac
-23108,3108,TC Galerija,44.801245,20.445412,1,0,Savsi venac
-23109,3109,TC Galerija,44.801699,20.4465,1,0,Savsi venac
-23110,3110,Beograd na vodi,44.801368,20.443949,1,0,Savsi venac
-23111,3111,Beograd na vodi,44.80077,20.44418,1,0,Savsi venac
-23112,3112,Beograd na vodi,44.800814,20.444695,1,0,Savsi venac
-23117,3117,Beograd na vodi,44.800753,20.444206,1,0,Savsi venac
-23127,3127,Savski most,44.8102364531,20.4529292129,1,0,Savsi venac
-23142,3142,Savski most,44.80977,20.452097,1,0,Savsi venac
-23147,3147,Trg Slavija,44.8034854,20.4656235,1,0,Savsi venac
-23239,3239,Tržni centar,44.7134049937,20.55929,1,0,Vozdovac
-23261,3261,Beograd (Jug),44.787885,20.47201,1,0,Vozdovac
-23263,3263,Beograd (Jug),44.787228,20.472573,1,0,Vozdovac
-23264,3264,Beograd (Jug),44.7874751,20.4706437,1,0,Vozdovac
-23268,3268,Tabanovačka,44.7870601,20.469346,1,0,Vozdovac
-23694,3694,Topčiderska okretnica,44.774371,20.4376863,1,0,Savsi venac
-23699,3699,Careva ćuprija,44.786439,20.431622,1,0,Savsi venac
-23700,3700,Careva ćuprija,44.786552,20.431733,1,0,Savsi venac
-23783,3783,Topčiderska okretnica,44.7740687,20.4379585,1,0,Savsi venac
-23997,3997,Dom garde 1,44.7765457,20.4398967,1,0,Savsi venac
-24119,4119,Brankov most 1,44.8146846557,20.4528529142,1,0,Savsi venac
-24120,4120,Kamenička 1,44.8115755,20.456269,1,0,Savsi venac
-24175,4175,Milorada Ekmečića 1,44.8136913,20.4507381,1,0,Savsi venac
-27052,7052,Beograd (Jug),44.7880833,20.4716079,1,0,Vozdovac
+20010,10,Ekonomski fakultet,44.810835,20.454103,1,0,Savski venac
+20012,12,Savski trg,44.806882,20.45513,1,0,Savski venac
+20013,13,Savski trg,44.807265449,20.4555010368,1,0,Savski venac
+20014,14,Palata pravde,44.804311,20.452994,1,0,Savski venac
+20015,15,Palata pravde,44.804614,20.453356,1,0,Savski venac
+20016,16,Mostar,44.798616,20.448546,1,0,Savski venac
+20017,17,Mostar,44.7987781,20.4488534,1,0,Savski venac
+20018,18,Sajam,44.796509,20.442649,1,0,Savski venac
+20019,19,Sajam,44.79645,20.442836,1,0,Savski venac
+20020,20,Ruska,44.7952963094,20.4382570088,1,0,Savski venac
+20021,21,Ruska,44.795119,20.437785,1,0,Savski venac
+20022,22,Gospodarska mehana,44.79373,20.431189,1,0,Savski venac
+20023,23,Gospodarska mehana,44.793754,20.431399,1,0,Savski venac
+20067,67,Trg Slavija /Nemanjina/,44.803494,20.464055,1,0,Savski venac
+20068,68,Trg Slavija /Nemanjina/,44.803196,20.464338,1,0,Savski venac
+20069,69,Savski trg,44.807624,20.457282,1,0,Savski venac
+20070,70,Savski trg,44.807172,20.457834,1,0,Savski venac
+20075,75,Dinarska,44.787769,20.462383,1,0,Savski venac
+20113,113,RK Beograđanka,44.806186,20.463736,1,0,Savski venac
+20152,152,Zvečanska,44.788623,20.465725,1,0,Savski venac
+20153,153,Trg oslobođenja,44.787189,20.466317,1,0,Voždovac
+20154,154,Trg oslobođenja,44.786173,20.467388,1,0,Voždovac
+20156,156,Bože Jankovića,44.783613,20.470349,1,0,Voždovac
+20157,157,Kralja Vladimira,44.782068,20.471433,1,0,Voždovac
+20158,158,Kralja Vladimira,44.781682,20.471822,1,0,Voždovac
+20159,159,Vitanovačka,44.777108,20.47451,1,0,Voždovac
+20160,160,Vitanovačka,44.777336,20.47457,1,0,Voždovac
+20161,161,Petrovačka,44.775205,20.475425,1,0,Voždovac
+20163,163,Nikšićka,44.771479,20.477921,1,0,Voždovac
+20164,164,Nikšićka,44.773039,20.477145,1,0,Voždovac
+20165,165,Visoka škola elektrotehnike,44.768438,20.479561,1,0,Voždovac
+20166,166,Visoka škola elektrotehnike,44.769181,20.479078,1,0,Voždovac
+20167,167,Saobraćajni fakultet,44.765168,20.482518,1,0,Voždovac
+20168,168,Saobraćajni fakultet,44.765954,20.48222,1,0,Voždovac
+20169,169,Voždovac,44.7608213,20.4847029,1,0,Voždovac
+20170,170,Banjica,44.757215,20.478068,1,0,Voždovac
+20171,171,Banjica,44.757337,20.477674,1,0,Voždovac
+20172,172,Vračarska,44.757012,20.481255,1,0,Voždovac
+20173,173,Vračarska,44.757188,20.48083,1,0,Voždovac
+20174,174,Voždovac,44.761379,20.484268,1,0,Voždovac
+20175,175,Voždovac,44.761134,20.48408,1,0,Voždovac
+20213,213,Škola Vojislav Ilić,44.790817,20.497958,1,0,Voždovac
+20215,215,Rimska,44.787447,20.499712,1,0,Voždovac
+20216,216,Rimska,44.787129,20.500129,1,0,Voždovac
+20218,218,Šumice,44.783979,20.501297,1,0,Voždovac
+20229,229,Bačvanska,44.7910103332,20.4943766528,1,0,Voždovac
+20230,230,Bačvanska,44.7908791254,20.4937880208,1,0,Voždovac
+20231,231,Grčića Milenka,44.79147,20.490838,1,0,Voždovac
+20232,232,Grčića Milenka,44.791638,20.489302,1,0,Voždovac
+20233,233,Kruševačka,44.790556,20.484853,1,0,Voždovac
+20234,234,Kruševačka,44.790794,20.485508,1,0,Voždovac
+20258,258,Šumice,44.782861,20.501421,1,0,Voždovac
+20259,259,Vladimira Tomanovića,44.781869,20.50207,1,0,Voždovac
+20260,260,Medaković 2,44.774867,20.499771,1,0,Voždovac
+20261,261,Medaković 2,44.77572,20.500228,1,0,Voždovac
+20262,262,Svetozara Radojčića,44.7721651268,20.5022641693,1,0,Voždovac
+20263,263,Svetozara Radojčića,44.77209,20.50274,1,0,Voždovac
+20268,268,Admirala Geprata,44.806769,20.461393,1,0,Savski venac
+20270,270,Birčaninova,44.805064,20.459619,1,0,Savski venac
+20271,271,Miloša Pocerca,44.802275,20.455919,1,0,Savski venac
+20272,272,Višegradska,44.801737,20.455691,1,0,Savski venac
+20273,273,Železnička stanica BGD centar,44.793153,20.450035,1,0,Savski venac
+20274,274,Ortopedski zavod,44.795163,20.448795,1,0,Savski venac
+20275,275,Muzej Jugoslavije,44.789679,20.454349,1,0,Savski venac
+20276,276,Muzej Jugoslavije,44.791009,20.453387,1,0,Savski venac
+20277,277,Stadion Partizan,44.78722,20.456972,1,0,Savski venac
+20278,278,Stadion Partizan,44.786079,20.457649,1,0,Savski venac
+20279,279,Bolnica Dragiša Mišović,44.777537,20.458143,1,0,Savski venac
+20280,280,Bolnica Dragiša Mišović,44.77768,20.458509,1,0,Savski venac
+20281,281,Paje Adamova,44.7727202712,20.4626621687,1,0,Savski venac
+20282,282,Paje Adamova,44.773786,20.461931,1,0,Savski venac
+20283,283,Vojna akademija,44.769358,20.466124,1,0,Savski venac
+20284,284,Vojna akademija,44.769944,20.46567,1,0,Savski venac
+20285,285,Vojnomedicinska akademija,44.765598,20.470142,1,0,Voždovac
+20286,286,Vojnomedicinska akademija,44.766599,20.469451,1,0,Voždovac
+20287,287,Plivalište Banjica,44.763028,20.47246,1,0,Savski venac
+20288,288,Plivalište Banjica,44.763997,20.471788,1,0,Voždovac
+20289,289,Paunova,44.759898,20.476307,1,0,Voždovac
+20290,290,"Železnička stanica ""BGD centar""",44.793403,20.450068,1,0,Savski venac
+20291,291,Baštovanska,44.75628,20.476894,1,0,Voždovac
+20292,292,Baštovanska,44.757101,20.477211,1,0,Voždovac
+20293,293,Kragujevačkih đaka,44.7540821242,20.4775579994,1,0,Voždovac
+20294,294,Kragujevačkih đaka,44.754857,20.477005,1,0,Voždovac
+20295,295,Banjica 2,44.751671,20.480116,1,0,Voždovac
+20296,296,Zeleni venac,44.8140885584,20.4556078599,1,0,Savski venac
+20360,360,Zeleni venac,44.814294,20.456928,1,0,Savski venac
+20380,380,Šumice,44.783669,20.49984,1,0,Voždovac
+20381,381,Hotel Srbija,44.784151,20.493723,1,0,Voždovac
+20382,382,Hotel Srbija,44.783954,20.496167,1,0,Voždovac
+20383,383,Grčića Milenka,44.784387,20.486416,1,0,Voždovac
+20384,384,Grčića Milenka,44.784212,20.4868,1,0,Voždovac
+20385,385,Dušanovac /pošta/,44.784783,20.481276,1,0,Voždovac
+20386,386,Dušanovac /pošta/,44.786401,20.479963,1,0,Voždovac
+20388,388,Dom zdravlja Voždovac,44.787647,20.473824,1,0,Voždovac
+20389,389,Stratimirovićeva,44.787884,20.475628,1,0,Voždovac
+20390,390,Južni bulevar,44.7913664184,20.4685989896,1,0,Voždovac
+20391,391,Franše DEperea,44.79093,20.468152,1,0,Voždovac
+20392,392,Franše DEperea,44.7908625,20.4673424,1,0,Voždovac
+20393,393,Deligradska,44.795798,20.457467,1,0,Savski venac
+20394,394,Deligradska,44.7953206717,20.4574181472,1,0,Savski venac
+20395,395,Mostar,44.797846,20.450609,1,0,Savski venac
+20396,396,Mostar,44.797491,20.450664,1,0,Savski venac
+20426,426,Vojislava Ilića,44.771878,20.504256,1,0,Voždovac
+20427,427,Vojislava Ilića,44.7717,20.504278,1,0,Voždovac
+20428,428,Zaplanjska,44.768815,20.500574,1,0,Voždovac
+20429,429,Zaplanjska,44.768538,20.500741,1,0,Voždovac
+20430,430,Naselje Braće Jerković,44.765013,20.499763,1,0,Voždovac
+20431,431,Naselje Braće Jerković,44.76567,20.50025,1,0,Voždovac
+20432,432,Braće Jerković (Mitrovo brdo),44.763134,20.4975,1,0,Voždovac
+20433,433,Braće Jerković (Mitrovo brdo),44.763647,20.498667,1,0,Voždovac
+20436,436,SC Sport eko,44.76463,20.493007,1,0,Voždovac
+20437,437,SC Sport eko,44.764134,20.493518,1,0,Voždovac
+20438,438,Jovana Bijelića,44.767853,20.490277,1,0,Voždovac
+20439,439,Jovana Bijelića,44.768657,20.489562,1,0,Voždovac
+20440,440,Meštrovićeva,44.77125,20.488091,1,0,Voždovac
+20441,441,Meštrovićeva,44.7723163268,20.487184399,1,0,Voždovac
+20442,442,Darvinova,44.772854,20.482304,1,0,Voždovac
+20443,443,Darvinova,44.771569,20.483153,1,0,Voždovac
+20444,444,Predraga Milojevića,44.775924,20.481285,1,0,Voždovac
+20445,445,Predraga Milojevića,44.7750747561,20.4815353885,1,0,Voždovac
+20446,446,Vitanovačka,44.779056,20.479743,1,0,Voždovac
+20447,447,Vitanovačka,44.779544,20.479334,1,0,Voždovac
+20448,448,Ljubićka (Univerzitet Singidunum),44.782846,20.47723,1,0,Voždovac
+20449,449,Ljubićka (Univerzitet Singidunum),44.7825713,20.4773245,1,0,Voždovac
+20450,450,Prešernova,44.78591,20.473136,1,0,Voždovac
+20451,451,Prešernova,44.785251,20.474186,1,0,Voždovac
+20452,452,Trg oslobođenja,44.7876,20.466393,1,0,Voždovac
+20478,478,Savski trg (Savska),44.80691,20.455408,1,0,Savski venac
+20493,493,Mostar,44.798788,20.449177,1,0,Savski venac
+20494,494,Mostar,44.7981847359,20.4489129159,1,0,Savski venac
+20495,495,Sajam,44.796413,20.44137,1,0,Savski venac
+20496,496,Sajam,44.7963526039,20.4421144469,1,0,Savski venac
+20497,497,Ruska,44.795092,20.435928,1,0,Savski venac
+20498,498,Ruska,44.795291,20.43821,1,0,Savski venac
+20499,499,Gospodarska mehana,44.794482,20.433663,1,0,Savski venac
+20500,500,Petlja Radnička,44.792436,20.426558,1,0,Savski venac
+20501,501,Petlja Radnička,44.7923345276,20.4271121778,1,0,Savski venac
+20542,542,Bebelova,44.7589360183,20.4835150178,1,0,Voždovac
+20543,543,Bebelova,44.75865,20.483356,1,0,Voždovac
+20559,559,Tetovska,44.789437,20.48052,1,0,Voždovac
+20560,560,Tetovska,44.790167,20.479981,1,0,Voždovac
+20561,561,Dušanovac /pošta/,44.785891,20.482219,1,0,Voždovac
+20562,562,Dušanovac /pošta/,44.786001,20.48246,1,0,Voždovac
+20563,563,Husova,44.783954,20.48044,1,0,Voždovac
+20564,564,Husova,44.783881,20.479699,1,0,Voždovac
+20565,565,Pive Karamatijevića,44.7658909,20.4913365,1,0,Voždovac
+20566,566,Pive Karamatijevića,44.766214,20.491303,1,0,Voždovac
+20567,567,Voždovački kružni put,44.762633,20.490216,1,0,Voždovac
+20568,568,Voždovački kružni put,44.762582,20.490583,1,0,Voždovac
+20569,569,Preduzeće Izolacija,44.75917,20.494218,1,0,Voždovac
+20570,570,Preduzeće Izolacija,44.76008,20.493532,1,0,Voždovac
+20571,571,Preduzeće Petar Velebit,44.756084,20.497457,1,0,Voždovac
+20572,572,Preduzeće Petar Velebit,44.756512,20.497272,1,0,Voždovac
+20573,573,Dušana Jovanovića,44.753925,20.500036,1,0,Voždovac
+20574,574,Dušana Jovanovića,44.754212,20.499976,1,0,Voždovac
+20575,575,Put za kumodraško groblje,44.751807,20.5027088,1,0,Voždovac
+20576,576,Put za kumodraško groblje,44.752407,20.502223,1,0,Voždovac
+20577,577,Junska,44.749866,20.500562,1,0,Voždovac
+20578,578,Junska,44.750037,20.501234,1,0,Voždovac
+20579,579,Kumodraž 2,44.748648,20.497785,1,0,Voždovac
+20580,580,Kumodraž 2,44.748996,20.499133,1,0,Voždovac
+20587,587,Miška Jovanovića,44.782719,20.481833,1,0,Voždovac
+20588,588,Miška Jovanovića,44.78246,20.482361,1,0,Voždovac
+20589,589,Peke Pavlovića,44.7808992251,20.4863204644,1,0,Voždovac
+20590,590,Peke Pavlovića,44.7810975941,20.4859098706,1,0,Voždovac
+20591,591,MZ Milunke Savić,44.7770856375,20.4885738215,1,0,Voždovac
+20592,592,MZ Milunke Savić,44.777574,20.488279,1,0,Voždovac
+20593,593,Centralno groblje,44.774326,20.491767,1,0,Voždovac
+20594,594,Centralno groblje,44.775238,20.490876,1,0,Voždovac
+20595,595,Jovana Bijelića,44.770872,20.493763,1,0,Voždovac
+20596,596,Jovana Bijelića,44.77197,20.493296,1,0,Voždovac
+20597,597,Dragice Končar 1,44.769853,20.496332,1,0,Voždovac
+20598,598,Dragice Končar 1,44.769823,20.496608,1,0,Voždovac
+20599,599,Dragice Končar,44.76813,20.499809,1,0,Voždovac
+20600,600,Dragice Končar,44.768411,20.499408,1,0,Voždovac
+20601,601,Naselje Braće Jerković,44.765272,20.499893,1,0,Voždovac
+20602,602,Naselje Braće Jerković,44.765385,20.500237,1,0,Voždovac
+20638,638,Birčaninova,44.8006854,20.46552314,1,0,Savski venac
+20640,640,Južni bulevar,44.790657,20.469907,1,0,Voždovac
+20641,641,Stratimirovićeva,44.789464,20.472073,1,0,Voždovac
+20642,642,GO Voždovac,44.787232,20.478204,1,0,Voždovac
+20643,643,Dušanovac /pošta/,44.785993,20.481396,1,0,Voždovac
+20644,644,Katarine Ivanović,44.77832,20.489803,1,0,Voždovac
+20645,645,Katarine Ivanović,44.778606,20.489218,1,0,Voždovac
+20646,646,Umljenovićeva,44.776993,20.493847,1,0,Voždovac
+20647,647,Umljenovićeva,44.777562,20.493807,1,0,Voždovac
+20648,648,Medaković 2,44.775364,20.497456,1,0,Voždovac
+20649,649,Medaković 2,44.775149695,20.4980086621,1,0,Voždovac
+20653,653,Dom zdravlja Šumice,44.7839471924,20.4918976828,1,0,Voždovac
+20676,676,Milića Marinovića,44.755334,20.490075,1,0,Voždovac
+20677,677,Milića Marinovića,44.756055,20.489132,1,0,Voždovac
+20678,678,Beranska,44.752387,20.492349,1,0,Voždovac
+20679,679,Beranska,44.7535574604,20.4917976546,1,0,Voždovac
+20680,680,Kalemarska,44.741874,20.500185,1,0,Voždovac
+20681,681,Kumodraž 2,44.74871,20.495362,1,0,Voždovac
+20682,682,Institut Torlak,44.74563,20.497531,1,0,Voždovac
+20683,683,Institut Torlak,44.746007,20.497381,1,0,Voždovac
+20684,684,Oktobarska,44.739755,20.502777,1,0,Voždovac
+20685,685,Oktobarska,44.740498,20.501648,1,0,Voždovac
+20688,688,MZ Kumodraž,44.738986,20.507585,1,0,Voždovac
+20689,689,MZ Kumodraž,44.738958,20.506951,1,0,Voždovac
+20690,690,Zemljoradnička,44.739808,20.510415,1,0,Voždovac
+20691,691,Zemljoradnička,44.739719,20.510125,1,0,Voždovac
+20692,692,Kovačka,44.74132,20.513553,1,0,Voždovac
+20693,693,Kovačka,44.741151,20.512353,1,0,Voždovac
+20694,694,Kumodraž 1,44.742104,20.515795,1,0,Voždovac
+20695,695,Kumodraž 1,44.742568013,20.5159667564,1,0,Voždovac
+20705,705,Voždovac,44.760915,20.484898,1,0,Voždovac
+20706,706,Palata pravde,44.804391,20.452884,1,0,Savski venac
+20744,744,Šumice,44.784036,20.50065,1,0,Voždovac
+20747,747,Vatrosprem,44.764842,20.487771,1,0,Voždovac
+20748,748,Vatrosprem,44.764754,20.488137,1,0,Voždovac
+20749,749,Cvetna,44.742061,20.504294,1,0,Voždovac
+20750,750,Kumodraž 1,44.744118,20.501233,1,0,Voždovac
+20751,751,Trg oslobođenja,44.787079,20.464046,1,0,Savski venac
+20752,752,Trg oslobođenja,44.787337,20.464447,1,0,Savski venac
+20753,753,Stadion Rajko Mitić,44.784137,20.46273,1,0,Savski venac
+20754,754,Stadion Rajko Mitić,44.7830140487,20.463008235,1,0,Savski venac
+20755,755,Šekspirova,44.78149,20.459982,1,0,Savski venac
+20756,756,Narodnog heroja Milana Tepića,44.779629,20.458637,1,0,Savski venac
+20757,757,Šolina,44.771429,20.454123,1,0,Savski venac
+20758,758,Šolina,44.771752,20.454531,1,0,Savski venac
+20759,759,Baje Pivljanina,44.769559,20.455359,1,0,Savski venac
+20760,760,Baje Pivljanina,44.769526,20.455779,1,0,Savski venac
+20761,761,Dedinje /Ortopedska bolnica/,44.766872,20.462308,1,0,Savski venac
+20762,762,Dedinje /Ortopedska bolnica/,44.767415,20.462032,1,0,Savski venac
+20770,770,Kozjačka,44.79372,20.447831,1,0,Savski venac
+20773,773,Topčiderska zvezda,44.789342,20.443873,1,0,Savski venac
+20774,774,Topčiderska zvezda,44.788756,20.444243,1,0,Savski venac
+20775,775,Vase Pelagića,44.789016,20.440898,1,0,Savski venac
+20776,776,Vase Pelagića,44.788729,20.440855,1,0,Savski venac
+20777,777,Vojislava Vučkovića,44.791759,20.441502,1,0,Savski venac
+20778,778,Vojislava Vučkovića,44.7926483804,20.4418739676,1,0,Savski venac
+20779,779,Senjačka,44.794346,20.442596,1,0,Savski venac
+20780,780,Topčidersko brdo /Senjak/,44.795738,20.443086,1,0,Savski venac
+20830,830,Škola Vojislav Ilić,44.791254,20.496676,1,0,Voždovac
+20831,831,Škola Vojislav Ilić,44.7913483126,20.4968607086,1,0,Voždovac
+20845,845,Trg oslobođenja,44.785033,20.465819,1,0,Voždovac
+20846,846,Trg oslobođenja,44.787025,20.465937,1,0,Voždovac
+20847,847,Veljka Lukića Kurjaka,44.779425,20.468566,1,0,Voždovac
+20848,848,Veljka Lukića Kurjaka,44.7801287397,20.4683668049,1,0,Voždovac
+20849,849,Atletska dvorana,44.776296,20.472682,1,0,Voždovac
+20850,850,Atletska dvorana,44.777576,20.471665,1,0,Voždovac
+20851,851,Fakultet organizacionih nauka,44.7704322,20.4759382,1,0,Voždovac
+20852,852,Fakultet organizacionih nauka,44.771388,20.47568,1,0,Voždovac
+20853,853,Crkva Sv. Vasilija Ostroškog,44.762438,20.479207,1,0,Voždovac
+20854,854,Crkva Sv. Vasilija Ostroškog,44.762282,20.479652,1,0,Voždovac
+20855,855,Paunova,44.761184,20.475101,1,0,Voždovac
+20856,856,Paunova,44.760877,20.476944,1,0,Voždovac
+20857,857,Pet solitera,44.759241,20.472999,1,0,Voždovac
+20858,858,Pet solitera,44.760164,20.473194,1,0,Voždovac
+20859,859,Mosorska,44.7652,20.477938,1,0,Voždovac
+20860,860,Mosorska,44.765612,20.478146,1,0,Voždovac
+20861,861,Raška,44.754654,20.468089,1,0,Savski venac
+20862,862,Raška,44.754504,20.47015,1,0,Voždovac
+20907,907,Bulevar Peka Dapčevića,44.762772,20.489376,1,0,Voždovac
+20908,908,Bulevar Peka Dapčevića,44.763244,20.49051,1,0,Voždovac
+20909,909,Trošarina,44.761578,20.48332,1,0,Voždovac
+20910,910,Trošarina,44.761298,20.483172,1,0,Voždovac
+20912,912,Nemanjina,44.807923,20.458359,1,0,Savski venac
+20913,913,Drinska,44.800898,20.451863,1,0,Savski venac
+20925,925,Trg Slavija /Nemanjina/,44.803415,20.464396,1,0,Savski venac
+20926,926,Trg Slavija /Nemanjina/,44.803013,20.464485,1,0,Savski venac
+20933,933,Zeleni venac,44.813812,20.457314,1,0,Savski venac
+20934,934,Zeleni venac,44.813919,20.456424,1,0,Savski venac
+20936,936,Miloša Pocerca,44.803524,20.455009,1,0,Savski venac
+21008,1008,Zeleni venac,44.813874,20.45662,1,0,Savski venac
+21041,1041,Železnička stanica BGD centar,44.792705,20.453811,1,0,Savski venac
+21043,1043,Bulevar kneza Aleksandra Karađorđevića,44.790013,20.456022,1,0,Savski venac
+21044,1044,Bulevar kneza Aleksandra Karađorđevića,44.789854,20.456013,1,0,Savski venac
+21047,1047,Zeleni venac,44.8141326611,20.4556311596,1,0,Savski venac
+21049,1049,Zeleni venac,44.814007,20.456989,1,0,Savski venac
+21208,1208,Pukovnika Petra Mišića,44.757848,20.495601,1,0,Voždovac
+21216,1216,Kneza Miloša,44.805257,20.461305,1,0,Savski venac
+21217,1217,Kneza Miloša,44.805373,20.460656,1,0,Savski venac
+21218,1218,Savski trg,44.807112,20.457736,1,0,Savski venac
+21219,1219,Durmitorska,44.8021285,20.451025,1,0,Savski venac
+21563,1563,Kefalonijska,44.730462,20.483233,1,0,Voždovac
+21597,1597,Voždovac,44.7608941,20.4838843,1,0,Voždovac
+21598,1598,Voždovac,44.760845,20.483878,1,0,Voždovac
+21599,1599,Banjica 2,44.75176114,20.48031371,1,0,Voždovac
+21600,1600,Banjica 2,44.752034,20.480258,1,0,Voždovac
+21601,1601,Riste Stefanovića,44.750208,20.479464,1,0,Voždovac
+21602,1602,Riste Stefanovića,44.749943,20.480635,1,0,Voždovac
+21603,1603,Voje Radića,44.746755,20.47697,1,0,Voždovac
+21604,1604,Voje Radića,44.746316,20.477307,1,0,Voždovac
+21605,1605,Jajinci /Dom zdravlja/,44.740136,20.486217,1,0,Voždovac
+21606,1606,Jajinci /Dom zdravlja/,44.741255,20.485251,1,0,Voždovac
+21607,1607,Milutina Miljkovića,44.735296,20.483842,1,0,Voždovac
+21608,1608,Milutina Miljkovića,44.73506,20.483843,1,0,Voždovac
+21609,1609,Spomen park Jajinci,44.727217,20.486418,1,0,Voždovac
+21610,1610,Spomen park Jajinci,44.729571,20.484277,1,0,Voždovac
+21611,1611,Rakovica selo (spomen česma),44.7265098329,20.4950693067,1,0,Voždovac
+21612,1612,Rakovica selo (spomen česma),44.7264296865,20.4943901979,1,0,Voždovac
+21613,1613,Rakovica selo,44.72161,20.498225,1,0,Voždovac
+21614,1614,Rakovica selo,44.721967,20.497447,1,0,Voždovac
+21615,1615,Kružni put,44.718743,20.503986,1,0,Voždovac
+21616,1616,Kružni put,44.719265,20.504165,1,0,Voždovac
+21617,1617,Beli potok /Kumbara/,44.710782,20.506097,1,0,Voždovac
+21618,1618,Beli potok /Kumbara/,44.7108029,20.5062134,1,0,Voždovac
+21619,1619,Pošta,44.701192,20.504215,1,0,Voždovac
+21620,1620,Pošta,44.7017,20.504911,1,0,Voždovac
+21621,1621,Avala,44.696209,20.501839,1,0,Voždovac
+21622,1622,Avala,44.696667,20.502038,1,0,Voždovac
+21623,1623,MZ Pinosava,44.695421,20.493019,1,0,Voždovac
+21624,1624,MZ Pinosava,44.6954679201,20.4938840098,1,0,Voždovac
+21625,1625,OŠ Vasa Čarapić,44.6950506683,20.4891881482,1,0,Voždovac
+21626,1626,OŠ Vasa Čarapić,44.694949,20.489372,1,0,Voždovac
+21627,1627,Zadruga,44.696749,20.483957,1,0,Voždovac
+21628,1628,Zadruga,44.696745,20.4835,1,0,Voždovac
+21629,1629,Groblje,44.696427,20.47877,1,0,Voždovac
+21630,1630,Put za Beli potok,44.70638,20.509221,1,0,Voždovac
+21631,1631,Put za Beli potok,44.7066461902,20.5090318356,1,0,Voždovac
+21632,1632,Beli potok /ulaz/,44.7037437382,20.5133849387,1,0,Voždovac
+21633,1633,Beli potok /ulaz/,44.704387,20.514956,1,0,Voždovac
+21634,1634,Beli potok /centar/,44.705361,20.51867,1,0,Voždovac
+21635,1635,OŠ Vojvoda Putnik,44.667184,20.498912,1,0,Voždovac
+21636,1636,Minel 3,44.6686430124,20.4917982643,1,0,Voždovac
+21637,1637,Minel 3,44.668498,20.492195,1,0,Voždovac
+21638,1638,Minel 2,44.667031,20.488338,1,0,Voždovac
+21651,1651,Minel 2,44.6673185317,20.4888159331,1,0,Voždovac
+21691,1691,Banjica 2,44.752064,20.479859,1,0,Voždovac
+21726,1726,Savski trg (Savska),44.8072210644,20.4552818515,1,0,Savski venac
+21730,1730,Vaznesenjska crkva,44.807888,20.46216,1,0,Savski venac
+21779,1779,Naselje Česma,44.6640793307,20.4851865411,1,0,Voždovac
+21880,1880,Zeleni venac,44.814048,20.456686,1,0,Savski venac
+21911,1911,Naselje Česma,44.664135,20.485645,1,0,Voždovac
+21912,1912,Bela reka,44.6574714584,20.4746006454,1,0,Voždovac
+21913,1913,Kolonija,44.6661617,20.5037684,1,0,Voždovac
+21914,1914,Kolonija,44.6661076004,20.5037981632,1,0,Voždovac
+21933,1933,Baza Voždovac,44.779018,20.497181,1,0,Voždovac
+21952,1952,Save Jovanovića,44.742495,20.483385,1,0,Voždovac
+21994,1994,Pedagoška akademija,44.781708,20.457972,1,0,Savski venac
+21995,1995,Pedagoška akademija,44.782607,20.458037,1,0,Savski venac
+21997,1997,Sanatorijum,44.679064,20.50578,1,0,Voždovac
+21998,1998,Sanatorijum,44.67922,20.505639,1,0,Voždovac
+21999,1999,Čaršija,44.672676,20.502956,1,0,Voždovac
+22000,2000,Čaršija,44.673066,20.503253,1,0,Voždovac
+22001,2001,Kolonija,44.666202,20.504386,1,0,Voždovac
+22002,2002,Kolonija,44.666280857,20.5042883638,1,0,Voždovac
+22003,2003,Železnička stanica Ripanj,44.661774,20.508194,1,0,Voždovac
+22004,2004,Železnička stanica Ripanj,44.662194,20.507869,1,0,Voždovac
+22005,2005,Put za Milovanoviće,44.657785,20.511509,1,0,Voždovac
+22006,2006,Put za Milovanoviće,44.657566,20.511728,1,0,Voždovac
+22007,2007,Rašin majdan,44.649435,20.510309,1,0,Voždovac
+22008,2008,Rašin majdan,44.649192,20.510346,1,0,Voždovac
+22009,2009,Ripanj /brdo/,44.6429653379,20.5144331531,1,0,Voždovac
+22010,2010,Ripanj /brdo/,44.643062,20.51432,1,0,Voždovac
+22011,2011,Ripanj /centar/,44.638879,20.520183,1,0,Voždovac
+22012,2012,Ripanj /centar/,44.639023,20.520137,1,0,Voždovac
+22013,2013,Brđani /Simići/,44.631383,20.52093,1,0,Voždovac
+22014,2014,Brđani /Simići/,44.631328,20.521092,1,0,Voždovac
+22015,2015,Put za Žuti breg,44.624519,20.521244,1,0,Voždovac
+22016,2016,Put za Žuti breg,44.624328,20.521312,1,0,Voždovac
+22017,2017,Brđani /škola/,44.619817,20.511803,1,0,Voždovac
+22018,2018,Brđani /škola/,44.6197891,20.5121884,1,0,Voždovac
+22019,2019,Ripanj /Brđani/,44.616696,20.50175,1,0,Voždovac
+22020,2020,Ripanj /Brđani/,44.6166194938,20.5011962858,1,0,Voždovac
+22022,2022,Draženovac 1,44.615386,20.494127,1,0,Voždovac
+22023,2023,Draženovac 1,44.61536,20.493774,1,0,Voždovac
+22024,2024,Draženovac 2,44.616983,20.482086,1,0,Voždovac
+22025,2025,Draženovac 2,44.616871,20.482367,1,0,Voždovac
+22026,2026,Draženovac 3,44.6215416,20.4761729,1,0,Voždovac
+22027,2027,Draženovac 3,44.621448,20.476048,1,0,Voždovac
+22033,2033,Šumareva kuća,44.680339,20.518097,1,0,Voždovac
+22034,2034,Šumareva kuća,44.680433,20.518393,1,0,Voždovac
+22035,2035,Put za Zuce,44.680843,20.533408,1,0,Voždovac
+22036,2036,Put za Zuce,44.680885,20.533005,1,0,Voždovac
+22037,2037,Zuce (ulaz),44.685374,20.547462,1,0,Voždovac
+22038,2038,Zuce (ulaz),44.685453,20.547372,1,0,Voždovac
+22039,2039,Zuce /prodavnica/,44.690923,20.552617,1,0,Voždovac
+22040,2040,Zuce /prodavnica/,44.690427,20.552162,1,0,Voždovac
+22041,2041,Zuce /ambulanta/,44.6942828757,20.5528448328,1,0,Voždovac
+22042,2042,Zuce /ambulanta/,44.693966,20.552712,1,0,Voždovac
+22043,2043,Zuce /centar/,44.699007,20.556869,1,0,Voždovac
+22044,2044,Zuce /centar/,44.698778,20.556907,1,0,Voždovac
+22045,2045,Zuce /crkva/,44.70214,20.552764,1,0,Voždovac
+22046,2046,Zuce /crkva/,44.7020079,20.5528324,1,0,Voždovac
+22047,2047,Zuce /Brđani 1/,44.703472,20.545169,1,0,Voždovac
+22048,2048,Zuce /Brđani 1/,44.703469,20.545335,1,0,Voždovac
+22049,2049,Zuce /Brđani 2/,44.699498,20.542037,1,0,Voždovac
+22050,2050,Zuce /Brđani 2/,44.699627,20.542325,1,0,Voždovac
+22051,2051,Zuce,44.696923,20.540102,1,0,Voždovac
+22128,2128,Farmaceutski fakultet,44.747441,20.496061,1,0,Voždovac
+22130,2130,Save Jovanovića,44.742635,20.483178,1,0,Voždovac
+22170,2170,OŠ Vasa Čarapić,44.704794,20.511203,1,0,Voždovac
+22171,2171,OŠ Vasa Čarapić,44.705029,20.51128,1,0,Voždovac
+22172,2172,Beli potok /centar/,44.70557,20.51902,1,0,Voždovac
+22173,2173,Braće Jakovljević,44.7080227469,20.5215760264,1,0,Voždovac
+22174,2174,Braće Jakovljević,44.708233,20.521871,1,0,Voždovac
+22175,2175,Glumačka,44.708907,20.52419,1,0,Voždovac
+22176,2176,Glumačka,44.708964,20.52404,1,0,Voždovac
+22177,2177,Beli potok,44.709253,20.526837,1,0,Voždovac
+22178,2178,Beli potok,44.709363,20.527094,1,0,Voždovac
+22199,2199,Kumodraž,44.744759,20.518157,1,0,Voždovac
+22200,2200,Kumodraž,44.744893,20.518252,1,0,Voždovac
+22248,2248,Kamenička,44.811825,20.456225,1,0,Savski venac
+22249,2249,Kalemarska,44.7423730128,20.4997056926,1,0,Voždovac
+22250,2250,MZ Kumodraž,44.738659,20.506417,1,0,Voždovac
+22258,2258,Put za Brest,44.621259,20.518875,1,0,Voždovac
+22259,2259,Put za Brest,44.621447,20.519364,1,0,Voždovac
+22260,2260,Put za Lukiće,44.617609,20.507252,1,0,Voždovac
+22261,2261,Put za Lukiće,44.616929,20.50643,1,0,Voždovac
+22297,2297,Dugo polje,44.71581,20.492925,1,0,Voždovac
+22300,2300,Dugo polje,44.715823,20.493703,1,0,Voždovac
+22314,2314,Gučevska,44.792508,20.457979,1,0,Savski venac
+22331,2331,Lipovački put,44.6298189724,20.4668648889,2,0,Voždovac
+22332,2332,Lipovački put,44.630055,20.466461,2,0,Voždovac
+22333,2333,Timočki put,44.634782,20.461941,2,0,Voždovac
+22334,2334,Timočki put,44.634264,20.462498,2,0,Voždovac
+22335,2335,Drenjak,44.6382863484,20.4572698474,2,0,Voždovac
+22337,2337,Lipovački put 4 deo,44.6443456122,20.4534349999,2,0,Voždovac
+22338,2338,Lipovački put 4 deo,44.644035,20.453487,2,0,Voždovac
+22339,2339,Stara Lipovica,44.6444662543,20.4458291733,2,0,Voždovac
+22340,2340,Stara Lipovica,44.644412,20.445981,2,0,Voždovac
+22341,2341,Prvomajska,44.646965,20.436433,2,0,Voždovac
+22342,2342,Prvomajska,44.646793,20.436726,2,0,Voždovac
+22353,2353,Zeleni venac,44.813787,20.457561,1,0,Savski venac
+22397,2397,Raskrsnica-Vrčin,44.6626104903,20.5434468399,1,0,Voždovac
+22398,2398,Raskrsnica-Vrčin,44.662945,20.543366,1,0,Voždovac
+22400,2400,Rasadnik,44.656221,20.549856,1,0,Voždovac
+22403,2403,Prnjavor /škola/,44.632246,20.554246,1,0,Voždovac
+22404,2404,Prnjavor /škola/,44.632257,20.55438,1,0,Voždovac
+22405,2405,Trešnja,44.6206157187,20.5552430684,1,0,Voždovac
+22406,2406,Trešnja,44.620864,20.555533,1,0,Voždovac
+22407,2407,Avalski cvet,44.614859,20.556402,1,0,Voždovac
+22408,2408,Avalski cvet,44.614921,20.55658,1,0,Voždovac
+22409,2409,Trešnja /okretnica/,44.6084945049,20.5557731564,1,0,Voždovac
+22410,2410,Kumodraž (Stepina kuća),44.742367,20.516088,1,0,Voždovac
+22412,2412,Ripanj /centar/,44.637953,20.520593,1,0,Voždovac
+22413,2413,Ripanj /centar/,44.637996,20.520391,1,0,Voždovac
+22415,2415,Teodora Drajzera,44.7805659,20.4478389,1,0,Savski venac
+22416,2416,Pivljanina Baje,44.765736,20.454451,1,0,Savski venac
+22417,2417,Milana Blagojevića Španca,44.757929,20.452569,1,0,Savski venac
+22418,2418,Pere Velimirovića,44.757843,20.459906,1,0,Savski venac
+22419,2419,Milana Blagojevića Španca,44.75808,20.451655,1,0,Savski venac
+22420,2420,Pivljanina Baje,44.765882,20.454556,1,0,Savski venac
+22422,2422,Teodora Drajzera,44.7806973,20.4469366,1,0,Savski venac
+22425,2425,Srednji Prnjavor,44.641178,20.551804,1,0,Voždovac
+22438,2438,IV beogradska gimnazija,44.7790635,20.4555063,1,0,Savski venac
+22439,2439,Teodora Drajzera 2,44.7805066,20.4498696,1,0,Savski venac
+22440,2440,Teodora Drajzera 2,44.7803336,20.450616,1,0,Savski venac
+22441,2441,IV beogradska gimnazija,44.7795964,20.4543047,1,0,Savski venac
+22449,2449,Stepa Stepanović,44.75814,20.486261,1,0,Voždovac
+22450,2450,Stepa Stepanović,44.757725,20.486798,1,0,Voždovac
+22484,2484,Bulevar Peka Dapčevića,44.76925,20.484507,1,0,Voždovac
+22485,2485,Bulevar Peka Dapčevića,44.769101,20.484744,1,0,Voždovac
+22496,2496,Palata pravde,44.804998,20.453866,1,0,Savski venac
+22498,2498,Durmitorska,44.802245,20.451601,1,0,Savski venac
+22519,2519,Pivljanina Baje 1,44.760549,20.452988,1,0,Savski venac
+22527,2527,Karagačka,44.681162,20.536793,1,0,Voždovac
+22528,2528,Karagačka,44.680724,20.535666,1,0,Voždovac
+22535,2535,Trešnja (škola),44.608731,20.556133,1,0,Voždovac
+22545,2545,Kasarna /glavni ulaz/,44.683969,20.544866,1,0,Voždovac
+22546,2546,Kasarna /glavni ulaz/,44.683946,20.544477,1,0,Voždovac
+22569,2569,Pivljanina Baje 1,44.761397,20.453293,1,0,Savski venac
+22582,2582,Topčiderski park,44.78225,20.440882,1,0,Savski venac
+22583,2583,Topčiderski park,44.781761,20.441443,1,0,Savski venac
+22589,2589,OŠ Vojvoda Putnik,44.667591,20.498434,1,0,Voždovac
+22590,2590,Hajdučki Potok,44.66102,20.48102,1,0,Voždovac
+22591,2591,Hajdučki Potok,44.660713,20.480428,1,0,Voždovac
+22595,2595,Pukovnika Petra Mišića,44.758608,20.495059,1,0,Voždovac
+22622,2622,Vojvode Vlahovića,44.762156,20.502104,1,0,Voždovac
+22623,2623,Vojvode Vlahovića 1,44.761647,20.50571,1,0,Voždovac
+22625,2625,Vojvode Vlahovića,44.762294,20.50185,1,0,Voždovac
+22670,2670,Bolnica Dragiša Mišović,44.776752,20.459308,1,0,Savski venac
+22674,2674,Topola,44.739953,20.504378,1,0,Voždovac
+22689,2689,Topčiderski park,44.781121,20.438821,1,0,Savski venac
+22720,2720,Naselje Stepa Stepanović,44.753588,20.496572,1,0,Voždovac
+22721,2721,Generala Štefanika,44.7547058582,20.4968876675,1,0,Voždovac
+22722,2722,Generala Štefanika,44.754964,20.496872,1,0,Voždovac
+22723,2723,Generala Vladimira Kondića,44.756078,20.495252,1,0,Voždovac
+22724,2724,Generala Vladimira Kondića,44.755804,20.495837,1,0,Voždovac
+22725,2725,Pukovnika Petra Mišića,44.757654,20.493119,1,0,Voždovac
+22726,2726,Pukovnika Petra Mišića,44.757045,20.493627,1,0,Voždovac
+22727,2727,Timočke divizije,44.759115,20.490993,1,0,Voždovac
+22728,2728,Timočke divizije,44.758858,20.491116,1,0,Voždovac
+22729,2729,OŠ Danilo Kiš,44.760081,20.487813,1,0,Voždovac
+22730,2730,OŠ Danilo Kiš,44.759898,20.488069,1,0,Voždovac
+22752,2752,Triše Kaclerovića,44.786338,20.470978,1,0,Voždovac
+22755,2755,Put za Ćumurane,44.626729,20.469711,1,0,Voždovac
+22756,2756,Put za Ćumurane,44.6270876422,20.4695671833,1,0,Voždovac
+22760,2760,MZ Ripanj,44.63944,20.52075,1,0,Voždovac
+22761,2761,MZ Ripanj,44.63977,20.52083,1,0,Voždovac
+22762,2762,Put za Kalajdžiće,44.642725,20.522123,1,0,Voždovac
+22763,2763,Put za Kalajdžiće,44.64225,20.52196,1,0,Voždovac
+22764,2764,Put za Nestoroviće,44.645627,20.522293,1,0,Voždovac
+22765,2765,Put za Nestoroviće,44.645432,20.522239,1,0,Voždovac
+22766,2766,Ripanj /groblje/,44.64789,20.52195,1,0,Voždovac
+22784,2784,Pošta,44.709486,20.518526,1,0,Voždovac
+22785,2785,Pošta,44.7094156,20.5181833,1,0,Voždovac
+22786,2786,Saveza boraca,44.711378,20.518565,1,0,Voždovac
+22787,2787,Saveza boraca,44.711313,20.518437,1,0,Voždovac
+22788,2788,Beli potok /naselje Kolonija/,44.712684,20.518295,1,0,Voždovac
+22789,2789,Beli potok /naselje Kolonija/,44.712532,20.518271,1,0,Voždovac
+22794,2794,Trešnja /okretnica/,44.608556,20.555783,1,0,Voždovac
+22795,2795,Put za Aluge,44.63573,20.52677,1,0,Voždovac
+22796,2796,Put za Aluge,44.63621,20.52579,1,0,Voždovac
+22797,2797,Pavićevac 1,44.636002,20.535726,1,0,Voždovac
+22798,2798,Pavićevac 1,44.63616,20.536,1,0,Voždovac
+22799,2799,Pavićevac 3,44.63319,20.54724,1,0,Voždovac
+22800,2800,Pavićevac 3,44.63347,20.54633,1,0,Voždovac
+22801,2801,Prnjavor /škola/,44.63292,20.55352,1,0,Voždovac
+22802,2802,Dinarska,44.787687,20.462992,1,0,Savski venac
+22820,2820,Pavićevac 2,44.634162,20.540679,1,0,Voždovac
+22821,2821,Pavićevac 2,44.634248,20.540631,1,0,Voždovac
+22841,2841,Flore Sends,44.7635896,20.4616454,1,0,Savski venac
+22842,2842,Flore Sends,44.7638706,20.461866,1,0,Savski venac
+22849,2849,Ortopedski zavod,44.79322,20.449598,1,0,Savski venac
+22856,2856,Beli potok (Igralište),44.711887,20.519756,1,0,Voždovac
+22857,2857,Saveza boraca 1,44.707622,20.518145,1,0,Voždovac
+22858,2858,Saveza boraca 1,44.707458,20.518485,1,0,Voždovac
+22861,2861,Dedinje (Ortopedska bolnica),44.766198,20.463558,1,0,Savski venac
+22862,2862,Dedinje (Ortopedska bolnica),44.766301,20.463976,1,0,Savski venac
+22863,2863,Miloja Đaka,44.764545,20.459308,1,0,Savski venac
+22864,2864,Miloja Đaka,44.76399,20.459769,1,0,Savski venac
+22865,2865,Omladinska,44.767971,20.458644,1,0,Savski venac
+22866,2866,Omladinska,44.767827,20.4585,1,0,Savski venac
+22873,2873,Zemljoradnička (ulaz),44.73916,20.511266,1,0,Voždovac
+22874,2874,Zemljoradnička (ulaz),44.739415,20.510471,1,0,Voždovac
+22875,2875,Đurđevdanska,44.736836,20.513054,1,0,Voždovac
+22876,2876,Đurđevdanska,44.736641,20.513137,1,0,Voždovac
+22877,2877,Zabran Torlak,44.733679,20.510893,1,0,Voždovac
+22878,2878,Zabran Torlak,44.734096,20.511239,1,0,Voždovac
+22879,2879,Put za razbojište,44.730903,20.511312,1,0,Voždovac
+22880,2880,Put za razbojište,44.731424,20.511242,1,0,Voždovac
+22881,2881,Rakovica selo (Gornji kraj),44.724937,20.507787,1,0,Voždovac
+22882,2882,Rakovica selo (Gornji kraj),44.725526,20.507603,1,0,Voždovac
+22883,2883,Zemljoradnička (izlaz) - Osečinska,44.7228443318,20.505114731,1,0,Voždovac
+22884,2884,Zemljoradnička (izlaz) - Osečinska,44.723309,20.50498,1,0,Voždovac
+22885,2885,Kružni put,44.719265,20.504441,1,0,Voždovac
+22890,2890,Petrovdanska,44.738089,20.513503,1,0,Voždovac
+22891,2891,Petrovdanska,44.738168,20.513365,1,0,Voždovac
+22892,2892,Pošta,44.702049,20.504565,1,0,Voždovac
+22893,2893,Pošta,44.702192,20.504014,1,0,Voždovac
+22894,2894,1. Nova,44.702296,20.500628,1,0,Voždovac
+22895,2895,1. Nova,44.702337,20.499567,1,0,Voždovac
+22896,2896,6. Nova,44.703081,20.496323,1,0,Voždovac
+22897,2897,6. Nova,44.703407,20.495512,1,0,Voždovac
+22898,2898,Institut Jaroslav Černi,44.704424,20.490868,1,0,Voždovac
+22903,2903,Železnička stanica Beograd centar - Terminus (pola,44.792745,20.454287,1,0,Savski venac
+22904,2904,Gučevska,44.792488,20.457577,1,0,Savski venac
+22906,2906,Toplice Milana,44.780741,20.498293,1,0,Voždovac
+22907,2907,Vladimira Tomanovića,44.781487,20.500277,1,0,Voždovac
+22908,2908,IKEA,44.709915,20.561189,1,0,Voždovac
+22913,2913,Astrid Lindgren,44.703593,20.572505,1,0,Voždovac
+22933,2933,Timočki put (ulaz),44.652459,20.510703,1,0,Voždovac
+22934,2934,Timočki put (ulaz),44.652948,20.511181,1,0,Voždovac
+22935,2935,Timočki put 2. deo,44.6484348239,20.5053879972,1,0,Voždovac
+22936,2936,Timočki put 2. deo,44.648401,20.505462,1,0,Voždovac
+22937,2937,Livadice,44.64785,20.497473,1,0,Voždovac
+22938,2938,Livadice,44.647829,20.49791,1,0,Voždovac
+22939,2939,Timočki put (srednji deo),44.64806,20.494179,1,0,Voždovac
+22940,2940,Timočki put (srednji deo),44.648139,20.494631,1,0,Voždovac
+22941,2941,Oklisak - trafo,44.644346,20.493106,1,0,Voždovac
+22942,2942,Oklisak - trafo,44.644772,20.493407,1,0,Voždovac
+22943,2943,Palanački potok,44.6413857407,20.4876445234,1,0,Voždovac
+22944,2944,Palanački potok,44.641411,20.487774,1,0,Voždovac
+22945,2945,Put za Zabran,44.637677,20.472531,1,0,Voždovac
+22946,2946,Put za Zabran,44.637505,20.471768,1,0,Voždovac
+22947,2947,Timočki put (izlaz),44.6362683723,20.4656775123,1,0,Voždovac
+22948,2948,Timočki put (izlaz),44.63616,20.466208,1,0,Voždovac
+22949,2949,Olge Jojić,44.74388,20.47561,1,0,Voždovac
+22950,2950,Milke Bosnić,44.741576,20.47537,1,0,Voždovac
+22951,2951,Ane Dobeš,44.73906,20.47684,1,0,Voždovac
+22952,2952,Milutina Miljkovića,44.736364,20.477519,1,0,Voždovac
+22953,2953,Donje naselje,44.73485,20.47552,1,0,Voždovac
+22954,2954,Vukosave Oljače,44.731248,20.479174,1,0,Voždovac
+22955,2955,Olimpska,44.729636,20.482066,1,0,Voždovac
+22956,2956,Torlački vis,44.733864,20.494744,1,0,Voždovac
+22957,2957,Brdska,44.736099,20.498433,1,0,Voždovac
+22958,2958,Šljivarska,44.73878,20.50208,1,0,Voždovac
+22963,2963,Šljivarska,44.73885,20.50202,1,0,Voždovac
+22964,2964,Brdska,44.73627,20.49889,1,0,Voždovac
+22965,2965,Torlački vis,44.73429,20.49492,1,0,Voždovac
+22966,2966,Olimpska,44.730022,20.481594,1,0,Voždovac
+22967,2967,Vukosave Oljače,44.731602,20.478923,1,0,Voždovac
+22968,2968,Donje naselje,44.73464,20.47581,1,0,Voždovac
+22969,2969,Milutina Miljkovića,44.736571,20.47788,1,0,Voždovac
+22970,2970,Ane Dobeš,44.738816,20.477237,1,0,Voždovac
+22971,2971,Milke Bosnić,44.74191,20.475744,1,0,Voždovac
+22972,2972,Olge Jojić,44.744391,20.475839,1,0,Voždovac
+22973,2973,Timočki put,44.635041,20.461822,1,0,Voždovac
+22974,2974,Timočki put,44.635137,20.462185,1,0,Voždovac
+22978,2978,Timočki put 1.deo,44.649814,20.507189,1,0,Voždovac
+22979,2979,Timočki put 1.deo,44.649926,20.50744,1,0,Voždovac
+22984,2984,Delovi - prilaz,44.69953,20.457695,1,0,Voždovac
+22985,2985,Delovi - prilaz,44.699531,20.457331,1,0,Voždovac
+22986,2986,Nova 3 - prilaz,44.699099,20.459119,1,0,Voždovac
+22987,2987,Nova 3 - prilaz,44.69927,20.45909,1,0,Voždovac
+22988,2988,Resnik (Patin majdan),44.69693,20.46109,1,0,Voždovac
+23018,3018,Železnička stanica Topčider,44.77695,20.437105,1,0,Savski venac
+23022,3022,Medaković 2,44.77711,20.499609,1,0,Voždovac
+23025,3025,Petlja Radnička,44.791008,20.4271,1,0,Savski venac
+23026,3026,Petlja Radnička,44.791391,20.427398,1,0,Savski venac
+23029,3029,Petlja Radnička,44.792503,20.426776,1,0,Savski venac
+23030,3030,Petlja Radnička,44.791959,20.426947,1,0,Savski venac
+23033,3033,Groblje,44.696364,20.478441,1,0,Voždovac
+23034,3034,Donji kraj,44.6962776536,20.4753967521,1,0,Voždovac
+23035,3035,Donji kraj,44.696056,20.474956,1,0,Voždovac
+23036,3036,Pinosava,44.6958123734,20.4708185657,1,0,Voždovac
+23037,3037,Put za Beli potok,44.706297,20.508603,1,0,Voždovac
+23038,3038,Put za Beli potok,44.7076824687,20.5083623178,1,0,Voždovac
+23050,3050,KC Srbije,44.8008,20.46039,1,0,Savski venac
+23051,3051,Pasterova,44.79913,20.4627,1,0,Savski venac
+23097,3097,Veselina Čajkanovića,44.771901,20.504959,1,0,Voždovac
+23098,3098,Narednika Dragutina Radakovića,44.746446,20.521139,1,0,Voždovac
+23099,3099,Narednika Dragutina Radakovića,44.746048,20.520817,1,0,Voždovac
+23104,3104,Savski park,44.806108,20.451231,1,0,Savski venac
+23105,3105,Savski park,44.807627,20.45164,1,0,Savski venac
+23106,3106,Kula Beograd,44.80299,20.448056,1,0,Savski venac
+23107,3107,Kula Beograd,44.803314,20.449217,1,0,Savski venac
+23108,3108,TC Galerija,44.801245,20.445412,1,0,Savski venac
+23109,3109,TC Galerija,44.801699,20.4465,1,0,Savski venac
+23110,3110,Beograd na vodi,44.801368,20.443949,1,0,Savski venac
+23111,3111,Beograd na vodi,44.80077,20.44418,1,0,Savski venac
+23112,3112,Beograd na vodi,44.800814,20.444695,1,0,Savski venac
+23117,3117,Beograd na vodi,44.800753,20.444206,1,0,Savski venac
+23127,3127,Savski most,44.8102364531,20.4529292129,1,0,Savski venac
+23142,3142,Savski most,44.80977,20.452097,1,0,Savski venac
+23147,3147,Trg Slavija,44.8034854,20.4656235,1,0,Savski venac
+23239,3239,Tržni centar,44.7134049937,20.55929,1,0,Voždovac
+23261,3261,Beograd (Jug),44.787885,20.47201,1,0,Voždovac
+23263,3263,Beograd (Jug),44.787228,20.472573,1,0,Voždovac
+23264,3264,Beograd (Jug),44.7874751,20.4706437,1,0,Voždovac
+23268,3268,Tabanovačka,44.7870601,20.469346,1,0,Voždovac
+23694,3694,Topčiderska okretnica,44.774371,20.4376863,1,0,Savski venac
+23699,3699,Careva ćuprija,44.786439,20.431622,1,0,Savski venac
+23700,3700,Careva ćuprija,44.786552,20.431733,1,0,Savski venac
+23783,3783,Topčiderska okretnica,44.7740687,20.4379585,1,0,Savski venac
+23997,3997,Dom garde 1,44.7765457,20.4398967,1,0,Savski venac
+24119,4119,Brankov most 1,44.8146846557,20.4528529142,1,0,Savski venac
+24120,4120,Kamenička 1,44.8115755,20.456269,1,0,Savski venac
+24175,4175,Milorada Ekmečića 1,44.8136913,20.4507381,1,0,Savski venac
+27052,7052,Beograd (Jug),44.7880833,20.4716079,1,0,Voždovac
 28764,8764,Barič - Kolonija,44.6510582647,20.2476490288,2,0,Obrenovac
 28765,8765,Barič - Kolonija,44.6511283,20.2476767,2,0,Obrenovac
 28768,8768,Barič - Rampa,44.6522668,20.2600094,2,0,Obrenovac
@@ -1262,8 +1262,8 @@ stop_id,stop_code,stop_name,stop_lat,stop_lon,zone_id,location_type,opstina_ime
 29474,9474,Bude Davidovića,44.65102,20.25696,2,0,Obrenovac
 29493,9493,Žive Borjanovića ,44.62898,20.17634,2,0,Obrenovac
 29494,9494,Žive Borjanovića,44.62889,20.17626,2,0,Obrenovac
-29495,9495,Vrčin (Avalski put),44.6627258712,20.5438779381,1,0,Vozdovac
-29496,9496,Vrčin (Avalski put),44.6629483,20.5434163503,1,0,Vozdovac
+29495,9495,Vrčin (Avalski put),44.6627258712,20.5438779381,1,0,Voždovac
+29496,9496,Vrčin (Avalski put),44.6629483,20.5434163503,1,0,Voždovac
 29514,9514,13. oktobra,44.639306,20.295951,2,0,Obrenovac
 29515,9515,13. oktobra,44.639443,20.295839,2,0,Obrenovac
 29516,9516,"OŠ ""14.oktobra""",44.63797,20.3026,2,0,Obrenovac
@@ -1276,6 +1276,6 @@ stop_id,stop_code,stop_name,stop_lat,stop_lon,zone_id,location_type,opstina_ime
 29626,9626,Rankovića kraj,44.5783389081,20.2545108669,2,0,Obrenovac
 29681,9681,Kraljevića Marka,44.6442313647,20.2934489658,2,0,Obrenovac
 29689,9689,Stublinčevića kraj - okretnica,44.5783290743,20.2484428534,2,0,Obrenovac
-29734,9734,Šumice,44.783790704,20.5005673411,1,0,Vozdovac
-29735,9735,Šumice,44.7837483,20.5004567,1,0,Vozdovac
+29734,9734,Šumice,44.783790704,20.5005673411,1,0,Voždovac
+29735,9735,Šumice,44.7837483,20.5004567,1,0,Voždovac
 29736,9736,Barič - Vinogradi,44.6568818128,20.2709471043,2,0,Obrenovac

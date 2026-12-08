@@ -222,3 +222,4 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 data/spojeno/stop_times.txt
+data_clear/sotp_times.txt

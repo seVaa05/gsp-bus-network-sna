@@ -1,4 +1,0 @@
-service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date,zone
-N,0,0,0,0,0,0,1,20230901,20291231,beograd
-S,0,0,0,0,0,1,0,20230901,20291231,beograd
-RD,1,1,1,1,1,0,0,20230901,20291231,beograd

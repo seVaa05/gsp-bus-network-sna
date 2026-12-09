@@ -1,3 +1,0 @@
-feed_publisher_name,feed_publisher_url,feed_lang,default_lang,feed_start_date,feed_end_date,feed_version,feed_contact_email,feed_contact_url,zone
-Gradska uprava grada Beograda Sekretarijat za javni prevoz,http://www.bgprevoz.rs,SR,sr,20261027,20291231,34,office@bgprevoz.rs,http://www.bgprevoz.rs,beograd
-Gradska uprava grada Beograda Sekretarijat za javni prevoz,http://www.bgprevoz.rs,SR,sr,20260513,20271231,9,office@bgprevoz.rs,http://www.bgprevoz.rs,predgradje

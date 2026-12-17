@@ -53,6 +53,9 @@ Result, saved in `data_clear/`:
 | `stop_times.txt` | 562,474 |
 | `calendar.txt` | 1 |
 
+
+`stop_times.txt` in `data_clear/` is prepared for the analysis and is not a standard GTFS file. Times in `arrival_time` and `departure_time` are stored as seconds after midnight (for example `20400` instead of `05:40:00`), so that travel times can be calculated directly. Two columns are added: `next_stop`, the ID of the next stop on the same trip (empty for the last stop of a trip), and `next_arr`, the arrival time at that next stop in seconds. The columns `pickup_type`, `drop_off_type` and `timepoint` are not included.
+
 The columns `zone` and `parent_station` are removed from these files. No rows are orphaned: every `stop_id` in `stop_times` exists in `stops`, every `trip_id` in `stop_times` exists in `trips`, and every `route_id` in `trips` exists in `routes`.
 
 ## Method

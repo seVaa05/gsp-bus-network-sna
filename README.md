@@ -53,7 +53,6 @@ Result, saved in `data_clear/`:
 | `stop_times.txt` | 562,474 |
 | `calendar.txt` | 1 |
 
-
 `stop_times.txt` in `data_clear/` is prepared for the analysis and is not a standard GTFS file. Times in `arrival_time` and `departure_time` are stored as seconds after midnight (for example `20400` instead of `05:40:00`), so that travel times can be calculated directly. Two columns are added: `next_stop`, the ID of the next stop on the same trip (empty for the last stop of a trip), and `next_arr`, the arrival time at that next stop in seconds. The columns `pickup_type`, `drop_off_type` and `timepoint` are not included.
 
 The columns `zone` and `parent_station` are removed from these files. No rows are orphaned: every `stop_id` in `stop_times` exists in `stops`, every `trip_id` in `stop_times` exists in `trips`, and every `route_id` in `trips` exists in `routes`.
@@ -73,8 +72,8 @@ The columns `zone` and `parent_station` are removed from these files. No rows ar
 - **Structural holes:** `nx.constraint` and `nx.effective_size` for each stop. A stop with high constraint is connected mostly to stops that are already connected to each other.
 - **Edge sensitivity:** edge betweenness centrality, which shows how many shortest paths pass through each edge, and bridges (`nx.bridges`), whose removal disconnects the graph.
 - **Hubs:** the number of neighbours of each stop (degree).
-- **Robustness test:** stops are removed in decreasing order of betweenness. The size of the largest connected component and the average shortest path length are recorded after each removal.
-- **Comparison of municipalities:** density, number of bridges, share of stops with low constraint, and the robustness curve for each municipality.
+- **Robustness test:** stops are removed in decreasing order of node betweenness, which is computed once on the full graph. After each removal the size of the largest connected component is recorded. The average shortest path length of that component is recorded every 10 removals.
+- **Comparison of municipalities:** density, number of bridges, share of bridges, share of stops with low constraint, mean constraint and effective size, and the robustness curve for each municipality.
 
 Community detection is not used, because it is not part of the question.
 
@@ -92,11 +91,11 @@ Comparison of the three municipalities (graphs with edges inside each municipali
 | Voždovac | 470 | 513 | 8 | 0.0047 | 148 | 0.288 | 0.211 | 0.527 | 2.150 |
 | Obrenovac | 640 | 755 | 3 | 0.0037 | 104 | 0.138 | 0.278 | 0.474 | 2.327 |
 
-Savski venac has the highest share of bridges (about 37 %), so its network is the closest to a tree. Obrenovac has the lowest share (about 14 %), which fits its more alternative paths between parts of the network. The mean constraint is lowest in Obrenovac (0.474) and highest in Savski venac (0.557). The share of stops with low constraint does not follow the same order: it is lowest in Voždovac (0.211). The mean effective size is similar in all three (2.15 to 2.33).
+Savski venac has the highest share of bridges (about 37 %), so its network is the closest to a tree. Obrenovac has the lowest share (about 14 %), which fits its more alternative paths between parts of the network. The mean constraint is lowest in Obrenovac (0.474) and highest in Savski venac (0.557). The mean effective size is similar in all three (2.15 to 2.33).
 
-The robustness test removes stops in decreasing order of betweenness and tracks the size of the largest connected component. Savski venac loses its largest component fastest: after 10 removed stops, 52 of its 152 stops remain in the largest component, and after 50 removals only 12 remain. Voždovac and Obrenovac keep their largest components for longer. Obrenovac has the largest absolute size after removals (225 after 50), but absolute sizes depend on network size, so the relative curve is the better comparison.
+The share of stops with low constraint depends on the threshold. With a threshold of 0.5, Voždovac has the lowest share (0.211), but at 0.3 and 0.4 it is also the lowest, while at 0.6 the order changes. Many stops have a constraint of exactly 0.5, so a strict comparison at that value is sensitive to ties. For this reason the ranking of the municipalities on this indicator is not treated as a result.
 
-The threshold of 0.5 for low constraint was chosen by hand. Stops with only one neighbour always have constraint 1, which affects the mean and the upper part of the distribution.
+The robustness test removes stops in decreasing order of betweenness and tracks the size of the largest connected component. Savski venac loses its largest component fastest: after 10 removed stops, 52 of its 152 stops remain in the largest component, and after 50 removals only 12 remain. Voždovac's largest component contains 446 of its 470 stops, and after 10 removals 236 remain. Obrenovac keeps its largest component for longest, with 225 stops remaining after 50 removals. Absolute sizes depend on network size, so the relative curve is the better comparison.
 
 ## Limitations
 
@@ -107,10 +106,11 @@ The threshold of 0.5 for low constraint was chosen by hand. Stops with only one 
 - **Border stops:** a stop on a municipal border is assigned to the first matching municipality.
 - **Scheduled times:** travel times are averages of planned values, not observed times.
 - **Undirected graph:** the direction of travel is not represented, so A→B and B→A are one edge.
+- **Low-constraint threshold:** the threshold of 0.5 was chosen by hand. Stops with only one neighbour always have constraint 1, and many stops have constraint exactly 0.5, so the share of low-constraint stops changes with the threshold and with the inclusion of end stops.
 
 ## Conclusion
 
-The network of Savski venac is the most vulnerable to the removal of key stops: most of its edges are bridges, and its largest component breaks apart quickly. Obrenovac has the smallest share of bridges and the slowest relative decline of its largest component, so it is the most robust of the three. Voždovac lies in between. Its low share of low-constraint stops suggests a different local structure, but this conclusion rests on one indicator and should be checked further. All conclusions are structural and apply to the planned timetable, not to actual passenger numbers.
+The network of Savski venac is the most vulnerable to the removal of key stops: most of its edges are bridges, and its largest component breaks apart quickly. Obrenovac has the smallest share of bridges and the slowest relative decline of its largest component, so it is the most robust of the three. Voždovac lies between the other two on the share of bridges (0.288) and the mean constraint (0.527). All conclusions are structural and apply to the planned timetable, not to actual passenger numbers.
 
 ## Use of generative AI
 
@@ -134,6 +134,7 @@ Three generative AI tools were used during the project. Prompts are quoted in Se
   - „Imam GTFS podatke u dva foldera: data/Beograd i data/prigradske. Oba foldera sadrže iste fajlove…“ (a request for code that merges the two feeds and removes duplicates, with the constraints listed).
   - „pre nego što nastavimo, hoću da u ovoj for petlji izmeniš kod tako da dodaš još jednu kolonu, a to je zone…“ (a request to add the `zone` column to the merge).
   - „Potrebno je da mi uredis trenutnu svesku koju sam napisao tako da bude lepo citljiva i da jasno prikazuje svaki od grafika.“
+
 The author checked and ran all code and verified the numbers in this README against the notebook output.
 
 ## License
@@ -159,6 +160,6 @@ result/             # HTML visualisations of the graphs
 
 1. Download the feeds and boundaries and unzip them into the folders described in Data.
 2. Run `notebooks/priprema_podataka_ociscen.ipynb`. It creates `data/spojeno/` and `data_clear/`.
-3. Run `notebooks/grafici.ipynb`. It reads `data_clear/` and builds the graph for each municipality.
+3. Run `notebooks/grafici.ipynb`. It reads `data_clear/` and builds the graph for each municipality, the measures, and the comparison. Set `sacuvaj=True` to save the interactive graphs to `result/`.
 
 Required Python packages: `pandas`, `geopandas`, `networkx`, `numpy`, `matplotlib`, `plotly`.

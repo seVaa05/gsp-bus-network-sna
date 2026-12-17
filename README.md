@@ -85,6 +85,7 @@ The data preparation and the graph construction are done. The measures listed ab
 |---|---|---|---|
 | Savski venac | 152 | 186 | 1 |
 | Voždovac | 470 | 513 | 8 |
+| Obrenovac | 640 | 755 | 3 |
 
 ## Limitations
 

@@ -82,13 +82,21 @@ Community detection is not used, because it is not part of the question.
 
 The data preparation and the graph construction are done. The measures listed above are being computed for each municipality.
 
-## Results so far
+## Results
 
-| Municipality | Nodes | Edges | Connected components |
-|---|---|---|---|
-| Savski venac | 152 | 186 | 1 |
-| Voždovac | 470 | 513 | 8 |
-| Obrenovac | 640 | 755 | 3 |
+Comparison of the three municipalities (graphs with edges inside each municipality only):
+
+| Municipality | Stops | Edges | Components | Density | Bridges | Share of bridges | Share of low constraint | Mean constraint | Mean effective size |
+|---|---|---|---|---|---|---|---|---|---|
+| Savski venac | 152 | 186 | 1 | 0.0162 | 68 | 0.366 | 0.263 | 0.557 | 2.322 |
+| Voždovac | 470 | 513 | 8 | 0.0047 | 148 | 0.288 | 0.211 | 0.527 | 2.150 |
+| Obrenovac | 640 | 755 | 3 | 0.0037 | 104 | 0.138 | 0.278 | 0.474 | 2.327 |
+
+Savski venac has the highest share of bridges (about 37 %), so its network is the closest to a tree. Obrenovac has the lowest share (about 14 %), which fits its more alternative paths between parts of the network. The mean constraint is lowest in Obrenovac (0.474) and highest in Savski venac (0.557). The share of stops with low constraint does not follow the same order: it is lowest in Voždovac (0.211). The mean effective size is similar in all three (2.15 to 2.33).
+
+The robustness test removes stops in decreasing order of betweenness and tracks the size of the largest connected component. Savski venac loses its largest component fastest: after 10 removed stops, 52 of its 152 stops remain in the largest component, and after 50 removals only 12 remain. Voždovac and Obrenovac keep their largest components for longer. Obrenovac has the largest absolute size after removals (225 after 50), but absolute sizes depend on network size, so the relative curve is the better comparison.
+
+The threshold of 0.5 for low constraint was chosen by hand. Stops with only one neighbour always have constraint 1, which affects the mean and the upper part of the distribution.
 
 ## Limitations
 
@@ -99,6 +107,10 @@ The data preparation and the graph construction are done. The measures listed ab
 - **Border stops:** a stop on a municipal border is assigned to the first matching municipality.
 - **Scheduled times:** travel times are averages of planned values, not observed times.
 - **Undirected graph:** the direction of travel is not represented, so A→B and B→A are one edge.
+
+## Conclusion
+
+The network of Savski venac is the most vulnerable to the removal of key stops: most of its edges are bridges, and its largest component breaks apart quickly. Obrenovac has the smallest share of bridges and the slowest relative decline of its largest component, so it is the most robust of the three. Voždovac lies in between. Its low share of low-constraint stops suggests a different local structure, but this conclusion rests on one indicator and should be checked further. All conclusions are structural and apply to the planned timetable, not to actual passenger numbers.
 
 ## Use of generative AI
 

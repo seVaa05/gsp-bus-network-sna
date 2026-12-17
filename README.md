@@ -80,7 +80,7 @@ Community detection is not used, because it is not part of the question.
 
 ### Status
 
-The data preparation and the graph construction are done. The measures listed above are being computed for each municipality.
+Data preparation, graph construction and the structural measures are complete for all three municipalities: structural holes (`constraint` and `effective_size`), edge betweenness, bridges and the robustness test. The comparison of the municipalities is in the Results section. The interactive graphs are saved to `result/` by running `notebooks/grafici.ipynb` with `sacuvaj=True`.
 
 ## Results
 
